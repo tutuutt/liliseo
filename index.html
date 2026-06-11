@@ -1,81 +1,1199 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>✨ Semesta Kenangan Liliseo 💖</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap"
+        rel="stylesheet">
     <style>
-        *{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:hidden}body{font-family:'Poppins',sans-serif;background:#0a0e27;color:#e0d5ff;overflow-x:hidden;position:relative;line-height:1.6;overflow-y:hidden}body.scrollable{overflow-y:auto}#galaxyCanvas{position:fixed;top:0;left:0;width:100%;height:100%;z-index:1}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes zoomIn{from{opacity:0;transform:scale(0.5)}to{opacity:1;transform:scale(1)}}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(20px)}}@keyframes pulse{0%,100%{opacity:0.6}50%{opacity:1}}@keyframes slideIn{from{opacity:0;transform:translateX(-50px)}to{opacity:1;transform:translateX(0)}}@keyframes shootingStar{0%{opacity:1;transform:translate(-100px,-100px)}100%{opacity:0;transform:translate(100px,100px)}}@keyframes heartFall{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(100vh)}}@keyframes confetti{0%{opacity:1;transform:translateY(0) rotate(0)}100%{opacity:0;transform:translateY(100vh) rotate(360deg)}}@keyframes popIn{from{opacity:0;transform:scale(0.3)}to{opacity:1;transform:scale(1)}}section{position:relative;z-index:2;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 20px}.landing{background:radial-gradient(ellipse at 50% 0%,rgba(255,182,217,0.1),transparent 70%);text-align:center;flex-direction:column;gap:30px}.landing h1{font-family:'Playfair Display',serif;font-size:clamp(2rem,10vw,4rem);color:#FFD6E7;text-shadow:0 0 30px rgba(255,182,217,0.5);animation:fadeIn 1s ease,pulse 3s ease-in-out 1s infinite;line-height:1.2}.landing .subtitle{font-size:clamp(1.2rem,5vw,2rem);color:#FFB6C1;animation:fadeIn 1.2s ease}.cta-btn{padding:15px 50px;background:linear-gradient(135deg,#FFB6C1 0%,#FFD6E7 100%);color:#fff;border:2px solid #FFD6E7;border-radius:50px;font-size:1.1rem;cursor:pointer;transition:all 0.3s;font-weight:600;animation:zoomIn 1.4s ease;box-shadow:0 0 20px rgba(255,182,217,0.3)}.cta-btn:hover{transform:scale(1.05);box-shadow:0 0 40px rgba(255,182,217,0.6)}.galaxy-section{min-height:300vh;position:relative}.galaxy-container{position:relative;width:100%;height:300vh;perspective:1000px}.photo-orb{position:fixed;width:80px;height:80px;border-radius:50%;background-size:cover;background-position:center;cursor:pointer;box-shadow:0 0 30px rgba(255,182,217,0.4);transition:all 0.3s;animation:float 4s ease-in-out infinite;border:3px solid rgba(255,182,217,0.3);z-index:10}.photo-orb:hover{transform:scale(1.1);box-shadow:0 0 50px rgba(255,182,217,0.8)}@media(max-width:768px){.photo-orb{width:60px;height:60px}}@media(max-width:500px){.photo-orb{width:50px;height:50px}}.checkpoint{position:relative;text-align:center;padding:100px 20px;animation:slideIn 0.8s ease}.checkpoint h2{font-family:'Playfair Display',serif;font-size:clamp(1.5rem,5vw,2.5rem);color:#FFD6E7;margin-bottom:20px;text-shadow:0 0 20px rgba(255,182,217,0.3)}.checkpoint p{font-size:1.1rem;color:#e0d5ff;max-width:600px;margin:0 auto}.letter-section{background:radial-gradient(circle at 50% 50%,rgba(255,182,217,0.1),transparent 70%);text-align:center;flex-direction:column}.letter-card{background:rgba(255,255,255,0.05);backdrop-filter:blur(10px);border:1px solid rgba(255,182,217,0.3);border-radius:20px;padding:60px 40px;max-width:700px;animation:popIn 1s ease;box-shadow:0 0 40px rgba(255,182,217,0.2)}.letter-card h2{font-family:'Playfair Display',serif;font-size:2rem;color:#FFD6E7;margin-bottom:30px;text-shadow:0 0 15px rgba(255,182,217,0.4)}.letter-card p{font-size:1rem;color:#e0d5ff;line-height:2;text-align:justify;margin-bottom:20px}.wish-section{background:radial-gradient(ellipse at 50% 100%,rgba(255,182,217,0.1),transparent 70%);flex-direction:column;gap:40px}.wish-section h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,3rem);color:#FFD6E7;text-shadow:0 0 20px rgba(255,182,217,0.4)}.stars-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:20px;max-width:900px;margin:0 auto}.star-wish{width:120px;height:120px;margin:0 auto;font-size:3rem;cursor:pointer;transition:all 0.3s;animation:pulse 2s ease-in-out infinite;filter:drop-shadow(0 0 10px rgba(255,182,217,0.4))}.star-wish:hover{transform:scale(1.2);filter:drop-shadow(0 0 30px rgba(255,182,217,0.8));animation:none}.wish-text{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);background:rgba(255,255,255,0.1);backdrop-filter:blur(20px);border:1px solid rgba(255,182,217,0.5);border-radius:15px;padding:30px 40px;text-align:center;max-width:400px;z-index:100;opacity:0;pointer-events:none;transition:all 0.3s}.wish-text.active{opacity:1;pointer-events:all}.wish-text p{font-size:1.2rem;color:#FFD6E7;font-weight:600}.ending{flex-direction:column;gap:20px;background:radial-gradient(circle at 50% 50%,rgba(255,182,217,0.15),transparent 70%)}.ending h2{font-family:'Playfair Display',serif;font-size:clamp(2rem,8vw,4rem);color:#FFD6E7;text-shadow:0 0 30px rgba(255,182,217,0.5);animation:fadeIn 1s ease}.ending p{font-size:1.2rem;color:#e0d5ff;animation:fadeIn 1.2s ease}.photo-popup{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.8);display:none;align-items:center;justify-content:center;z-index:200;opacity:0;transition:opacity 0.3s}.photo-popup.active{display:flex;opacity:1}.popup-content{background:rgba(255,255,255,0.08);backdrop-filter:blur(20px);border:1px solid rgba(255,182,217,0.3);border-radius:20px;padding:30px;max-width:500px;width:90%;animation:popIn 0.5s ease;position:relative}.popup-close{position:absolute;top:15px;right:15px;font-size:2rem;cursor:pointer;color:#FFD6E7;transition:all 0.3s}.popup-close:hover{transform:rotate(90deg);color:#FFB6C1}.popup-img{width:100%;border-radius:15px;margin-bottom:20px;box-shadow:0 0 30px rgba(255,182,217,0.3)}.popup-title{font-size:1.5rem;color:#FFD6E7;margin-bottom:10px;font-weight:700}.popup-desc{font-size:0.95rem;color:#e0d5ff;line-height:1.8}#musicBtn{position:fixed;bottom:30px;right:30px;width:60px;height:60px;background:linear-gradient(135deg,#FFB6C1,#FFD6E7);border:none;border-radius:50%;font-size:1.5rem;cursor:pointer;z-index:50;box-shadow:0 0 20px rgba(255,182,217,0.4);transition:all 0.3s}#musicBtn:hover{transform:scale(1.1);box-shadow:0 0 40px rgba(255,182,217,0.6)}#backToTop{position:fixed;bottom:30px;left:30px;width:60px;height:60px;background:linear-gradient(135deg,#FFB6C1,#FFD6E7);border:none;border-radius:50%;color:#fff;font-size:1.5rem;cursor:pointer;z-index:50;opacity:0;transition:all 0.3s;pointer-events:none}#backToTop.show{opacity:1;pointer-events:all}#backToTop:hover{transform:scale(1.1)}.volume-control{position:fixed;bottom:100px;right:30px;background:rgba(255,255,255,0.1);backdrop-filter:blur(10px);border:1px solid rgba(255,182,217,0.3);padding:10px;border-radius:10px;opacity:0;transition:opacity 0.3s;z-index:50}.volume-control.show{opacity:1}.volume-slider{width:100px;height:5px;cursor:pointer;accent-color:#FFD6E7}@media(max-width:768px){section{padding:30px 20px;min-height:80vh}.landing h1{font-size:clamp(1.5rem,8vw,2.5rem)}.letter-card{padding:40px 25px}.photo-popup{padding:20px}.popup-content{max-width:90vw}#musicBtn,#backToTop{width:50px;height:50px;font-size:1.2rem}}canvas{display:block}@keyframes fadeOut{0%{opacity:0.8}100%{opacity:0}}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #0a0e27;
+            color: #e0d5ff;
+            overflow-x: hidden;
+            position: relative;
+            line-height: 1.6;
+            overflow-y: hidden
+        }
+
+        body.scrollable {
+            overflow-y: auto
+        }
+
+        #galaxyCanvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            will-change: transform
+        }
+
+        .progress-bar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #FFD6E7, #FFB6C1);
+            width: 0;
+            z-index: 999;
+            transition: width 0.3s ease
+        }
+
+        .minimap {
+            position: fixed;
+            right: 20px;
+            top: 20px;
+            width: 150px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 217, 0.3);
+            border-radius: 10px;
+            padding: 15px;
+            z-index: 50;
+            opacity: 0;
+            transition: opacity 0.3s
+        }
+
+        .minimap.show {
+            opacity: 1
+        }
+
+        .minimap-item {
+            font-size: 0.8rem;
+            color: #FFD6E7;
+            padding: 8px;
+            cursor: pointer;
+            border-radius: 5px;
+            transition: all 0.2s;
+            margin: 5px 0
+        }
+
+        .minimap-item:hover {
+            background: rgba(255, 182, 217, 0.2);
+            transform: translateX(5px)
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                opacity: 0;
+                transform: scale(0.5)
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(15px)
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 0.6
+            }
+
+            50% {
+                opacity: 1
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        @keyframes shootingStar {
+            0% {
+                opacity: 1;
+                transform: translate(-100px, -100px)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translate(100px, 100px)
+            }
+        }
+
+        @keyframes heartFall {
+            0% {
+                opacity: 1;
+                transform: translateY(0)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(100vh)
+            }
+        }
+
+        @keyframes confetti {
+            0% {
+                opacity: 1;
+                transform: translateY(0) rotate(0)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotate(360deg)
+            }
+        }
+
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: scale(0.3)
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                filter: drop-shadow(0 0 10px rgba(255, 182, 217, 0.4))
+            }
+
+            50% {
+                filter: drop-shadow(0 0 30px rgba(255, 182, 217, 0.8))
+            }
+        }
+
+        @keyframes grandFinale {
+            0% {
+                opacity: 0;
+                transform: scale(0.5) rotateZ(-10deg)
+            }
+
+            50% {
+                transform: scale(1.2) rotateZ(5deg)
+            }
+
+            100% {
+                opacity: 1;
+                transform: scale(1) rotateZ(0)
+            }
+        }
+
+        section {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 60px 20px;
+            min-height: auto
+        }
+
+        .landing {
+            background: radial-gradient(ellipse at 50% 0%, rgba(255, 182, 217, 0.1), transparent 70%);
+            text-align: center;
+            flex-direction: column;
+            gap: 30px;
+            height: 100vh;
+            min-height: 100vh
+        }
+
+        .landing h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 10vw, 4rem);
+            color: #FFD6E7;
+            text-shadow: 0 0 30px rgba(255, 182, 217, 0.5);
+            animation: fadeIn 1s ease, pulse 3s ease-in-out 1s infinite;
+            line-height: 1.2
+        }
+
+        .landing .subtitle {
+            font-size: clamp(1.2rem, 5vw, 2rem);
+            color: #FFB6C1;
+            animation: fadeIn 1.2s ease
+        }
+
+        .cta-btn {
+            padding: 15px 50px;
+            background: linear-gradient(135deg, #FFB6C1 0%, #FFD6E7 100%);
+            color: #fff;
+            border: 2px solid #FFD6E7;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 600;
+            animation: zoomIn 1.4s ease;
+            box-shadow: 0 0 20px rgba(255, 182, 217, 0.3);
+            will-change: transform
+        }
+
+        .cta-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 40px rgba(255, 182, 217, 0.6)
+        }
+
+        .galaxy-hero {
+            position: relative;
+            padding: 60px 20px;
+            min-height: auto;
+            flex-direction: column;
+            gap: 30px;
+            background: linear-gradient(180deg, transparent, rgba(255, 182, 217, 0.05))
+        }
+
+        .galaxy-hero h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3rem);
+            color: #FFD6E7;
+            text-shadow: 0 0 20px rgba(255, 182, 217, 0.3)
+        }
+
+        .galaxy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 15px;
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto
+        }
+
+        @media(min-width:768px) {
+            .galaxy-grid {
+                grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                gap: 20px
+            }
+        }
+
+        @media(min-width:1200px) {
+            .galaxy-grid {
+                grid-template-columns: repeat(5, 1fr);
+                gap: 25px
+            }
+        }
+
+        .photo-item {
+            position: relative;
+            aspect-ratio: 1;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            animation: float 4s ease-in-out infinite;
+            animation-delay: calc(var(--index) * 0.15s);
+            will-change: transform
+        }
+
+        .photo-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease
+        }
+
+        .photo-item:hover img {
+            transform: scale(1.1)
+        }
+
+        .photo-item::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255, 182, 217, 0.3), rgba(255, 182, 217, 0.1));
+            opacity: 0;
+            transition: opacity 0.3s
+        }
+
+        .photo-item:hover::before {
+            opacity: 1
+        }
+
+        .photo-item-blur {
+            background: linear-gradient(135deg, #FFB6C1, #FFD6E7);
+            animation: pulse 2s ease-in-out infinite
+        }
+
+        .checkpoint {
+            padding: 50px 20px;
+            min-height: auto;
+            flex-direction: column;
+            text-align: center;
+            animation: slideIn 0.8s ease
+        }
+
+        .checkpoint h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.5rem, 5vw, 2.5rem);
+            color: #FFD6E7;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px rgba(255, 182, 217, 0.3)
+        }
+
+        .checkpoint p {
+            font-size: 1.1rem;
+            color: #e0d5ff;
+            max-width: 600px;
+            margin: 0 auto
+        }
+
+        .letter-section {
+            background: radial-gradient(circle at 50% 50%, rgba(255, 182, 217, 0.1), transparent 70%);
+            flex-direction: column;
+            padding: 60px 20px
+        }
+
+        .letter-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 217, 0.3);
+            border-radius: 20px;
+            padding: 60px 40px;
+            max-width: 700px;
+            animation: popIn 1s ease;
+            box-shadow: 0 0 40px rgba(255, 182, 217, 0.2)
+        }
+
+        .letter-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #FFD6E7;
+            margin-bottom: 30px;
+            text-shadow: 0 0 15px rgba(255, 182, 217, 0.4)
+        }
+
+        .letter-card p {
+            font-size: 1rem;
+            color: #e0d5ff;
+            line-height: 2;
+            text-align: justify;
+            margin-bottom: 20px
+        }
+
+        .wish-section {
+            background: radial-gradient(ellipse at 50% 100%, rgba(255, 182, 217, 0.1), transparent 70%);
+            flex-direction: column;
+            gap: 40px;
+            padding: 60px 20px
+        }
+
+        .wish-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3rem);
+            color: #FFD6E7;
+            text-shadow: 0 0 20px rgba(255, 182, 217, 0.4)
+        }
+
+        .stars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+            width: 100%
+        }
+
+        .star-wish {
+            width: 100%;
+            max-width: 120px;
+            aspect-ratio: 1;
+            font-size: 3rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            animation: pulse 2s ease-in-out infinite;
+            filter: drop-shadow(0 0 10px rgba(255, 182, 217, 0.4));
+            will-change: transform
+        }
+
+        .star-wish:hover {
+            transform: scale(1.2);
+            filter: drop-shadow(0 0 30px rgba(255, 182, 217, 0.8));
+            animation: glow 0.6s ease-in-out
+        }
+
+        .wish-text {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 182, 217, 0.5);
+            border-radius: 15px;
+            padding: 30px 40px;
+            text-align: center;
+            max-width: 400px;
+            z-index: 100;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s;
+            animation: glow 1s ease-in-out
+        }
+
+        .wish-text.active {
+            opacity: 1;
+            pointer-events: all
+        }
+
+        .wish-text p {
+            font-size: 1.2rem;
+            color: #FFD6E7;
+            font-weight: 600
+        }
+
+        .ending {
+            flex-direction: column;
+            gap: 20px;
+            background: radial-gradient(circle at 50% 50%, rgba(255, 182, 217, 0.15), transparent 70%);
+            padding: 60px 20px;
+            min-height: auto
+        }
+
+        .ending h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 8vw, 4rem);
+            color: #FFD6E7;
+            text-shadow: 0 0 30px rgba(255, 182, 217, 0.5);
+            animation: grandFinale 1.5s ease
+        }
+
+        .ending p {
+            font-size: 1.2rem;
+            color: #e0d5ff;
+            animation: fadeIn 1.2s ease
+        }
+
+        .photo-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.9);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 200;
+            opacity: 0;
+            transition: opacity 0.3s;
+            backdrop-filter: blur(5px);
+            padding: 20px
+        }
+
+        .photo-popup.active {
+            display: flex;
+            opacity: 1
+        }
+
+        .popup-content {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 182, 217, 0.3);
+            border-radius: 20px;
+            padding: 30px;
+            max-width: 600px;
+            width: 90%;
+            animation: popIn 0.5s ease;
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto
+        }
+
+        .popup-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #FFD6E7;
+            transition: all 0.3s;
+            background: rgba(255, 182, 217, 0.1);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center
+        }
+
+        .popup-close:hover {
+            transform: rotate(90deg);
+            color: #FFB6C1;
+            background: rgba(255, 182, 217, 0.2)
+        }
+
+        .popup-img {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 0 30px rgba(255, 182, 217, 0.3)
+        }
+
+        .popup-title {
+            font-size: 1.5rem;
+            color: #FFD6E7;
+            margin-bottom: 10px;
+            font-weight: 700
+        }
+
+        .popup-desc {
+            font-size: 0.95rem;
+            color: #e0d5ff;
+            line-height: 1.8
+        }
+
+        #musicBtn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #FFB6C1, #FFD6E7);
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 50;
+            box-shadow: 0 0 20px rgba(255, 182, 217, 0.4);
+            transition: all 0.3s;
+            will-change: transform
+        }
+
+        #musicBtn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 40px rgba(255, 182, 217, 0.6)
+        }
+
+        #backToTop {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #FFB6C1, #FFD6E7);
+            border: none;
+            border-radius: 50%;
+            color: #fff;
+            font-size: 1.5rem;
+            cursor: pointer;
+            z-index: 50;
+            opacity: 0;
+            transition: all 0.3s;
+            pointer-events: none;
+            will-change: transform
+        }
+
+        #backToTop.show {
+            opacity: 1;
+            pointer-events: all
+        }
+
+        #backToTop:hover {
+            transform: scale(1.1)
+        }
+
+        .volume-control {
+            position: fixed;
+            bottom: 100px;
+            right: 30px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 217, 0.3);
+            padding: 10px;
+            border-radius: 10px;
+            opacity: 0;
+            transition: opacity 0.3s;
+            z-index: 50
+        }
+
+        .volume-control.show {
+            opacity: 1
+        }
+
+        .volume-slider {
+            width: 100px;
+            height: 5px;
+            cursor: pointer;
+            accent-color: #FFD6E7
+        }
+
+        @media(max-width:768px) {
+            section {
+                padding: 40px 15px;
+                gap: 20px
+            }
+
+            .letter-card {
+                padding: 40px 25px
+            }
+
+            .photo-popup {
+                padding: 15px
+            }
+
+            .popup-content {
+                max-width: 90vw;
+                padding: 25px
+            }
+
+            #musicBtn,
+            #backToTop {
+                width: 50px;
+                height: 50px;
+                font-size: 1.2rem;
+                bottom: 20px
+            }
+
+            .minimap {
+                width: 130px;
+                right: 15px;
+                top: 15px;
+                padding: 12px
+            }
+
+            .volume-control {
+                bottom: 80px;
+                right: 20px
+            }
+        }
+
+        @media(max-width:500px) {
+            section {
+                padding: 30px 10px
+            }
+
+            .landing {
+                gap: 20px
+            }
+
+            .cta-btn {
+                padding: 12px 40px;
+                font-size: 1rem
+            }
+
+            .checkpoint h2 {
+                font-size: 1.3rem
+            }
+
+            .checkpoint p {
+                font-size: 0.95rem
+            }
+
+            .letter-card {
+                padding: 30px 20px;
+                margin: 0 10px
+            }
+
+            .ending h2 {
+                font-size: 1.8rem
+            }
+
+            .stars-grid {
+                gap: 15px
+            }
+
+            .minimap {
+                width: 120px;
+                right: 10px;
+                top: 10px
+            }
+
+            .minimap-item {
+                font-size: 0.75rem;
+                padding: 6px
+            }
+        }
+
+        canvas {
+            display: block
+        }
+
+        @keyframes fadeOut {
+            0% {
+                opacity: 0.8
+            }
+
+            100% {
+                opacity: 0
+            }
+        }
     </style>
 </head>
+
 <body>
     <canvas id="galaxyCanvas"></canvas>
+    <div class="progress-bar" id="progressBar"></div>
+    <div class="minimap" id="minimap">
+        <div class="minimap-item" onclick="scrollToSection('landing')">🏠 Hero</div>
+        <div class="minimap-item" onclick="scrollToSection('galaxyHero')">✨ Kenangan</div>
+        <div class="minimap-item" onclick="scrollToSection('letterSection')">💌 Surat</div>
+        <div class="minimap-item" onclick="scrollToSection('wishSection')">⭐ Harapan</div>
+        <div class="minimap-item" onclick="scrollToSection('ending')">🎂 Penutup</div>
+    </div>
+
     <section class="landing" id="landing">
         <h1>✨ Selamat Ulang Tahun ke-22 ✨</h1>
         <div class="subtitle">💕 Liliseo 💕</div>
         <button class="cta-btn" onclick="startJourney()">🚀 Mulai Menjelajah</button>
     </section>
-    <section class="galaxy-section" id="galaxySection">
-        <div class="galaxy-container" id="galaxyContainer"></div>
+
+    <section class="galaxy-hero" id="galaxyHero">
+        <h2>🌌 Semesta Kenangan</h2>
+        <div class="galaxy-grid" id="galaxyGrid"></div>
     </section>
+
     <section class="checkpoint" id="checkpoint1">
         <h2>🌸 Masa Kecil</h2>
         <p>Penuh dengan kepolosan, tawa yang indah, dan mimpi-mimpi sederhana yang tulus.</p>
     </section>
+
     <section class="checkpoint" id="checkpoint2">
         <h2>🌸 Masa Sekolah</h2>
         <p>Waktu untuk belajar, berteman, dan menciptakan kenangan yang tak terlupakan.</p>
     </section>
+
     <section class="checkpoint" id="checkpoint3">
         <h2>🌸 Masa Remaja</h2>
         <p>Menemukan identitas diri, mengenal dunia dengan perspektif baru, dan tumbuh menjadi lebih dewasa.</p>
     </section>
+
     <section class="checkpoint" id="checkpoint4">
         <h2>🌸 Menjadi Pribadi Hebat</h2>
         <p>Berkembang menjadi sosok yang berwarna, berkarakter, dan menginspirasi banyak orang.</p>
     </section>
+
     <section class="checkpoint" id="checkpoint5">
         <h2>🌸 Usia 22 Tahun Hari Ini</h2>
         <p>Langkah baru menuju masa depan yang lebih cerah, penuh peluang, dan penuh berkah.</p>
     </section>
+
     <section class="letter-section" id="letterSection">
         <div class="letter-card">
             <h2>💌 Surat Ulang Tahun Untukmu</h2>
             <p>Liliseo yang Luar Biasa,</p>
-            <p>Hari ini adalah hari istimewa untuk merayakan kehadiran seorang pribadi yang begitu berharga dalam kehidupan kita semua. Hari ini kamu memasuki usia ke-22, dan aku ingin mengucapkan dari hati ke hati, selamat ulang tahun, Liliseo.</p>
-            <p>Ketika melihat perjalanan hidupmu, aku melihat sosok yang terus tumbuh, belajar, dan menjadi versi yang lebih baik dari hari ke hari. Kamu adalah contoh nyata bahwa kehidupan yang bermakna dibangun dari keputusan-keputusan kecil setiap harinya.</p>
-            <p>Semoga kebahagiaan bukan hanya datang pada hari istimewa ini, tetapi juga menjadi bagian dari setiap hari hidupmu. Semoga kamu merasakan kedamaian dalam hati, kepercayaan diri dalam menghadapi tantangan, dan keberanian untuk bermimpi lebih besar.</p>
-            <p>Aku berdoa agar rezekimu selalu lancar, terbuka peluang-peluang indah di setiap langkah, dan usahamu selalu diberikan hasil yang maksimal. Semoga Tuhan memberikan kemudahan dalam setiap urusan, baik dalam pendidikan, karier, maupun kehidupan pribadimu.</p>
-            <p>Terima kasih telah menjadi pribadi yang kuat, baik, dan selalu berusaha melakukan hal terbaik. Terima kasih karena dengan kehadiranmu, dunia ini menjadi lebih warna, lebih hangat, dan lebih bermakna bagi banyak orang.</p>
-            <p style="margin-top:30px;font-weight:600;">Dengan tulus dan penuh cinta,<br>Orang-orang yang menyayangimu 💖</p>
+            <p>Hari ini adalah hari istimewa untuk merayakan kehadiran seorang pribadi yang begitu berharga dalam
+                kehidupan kita semua. Hari ini kamu memasuki usia ke-22, dan aku ingin mengucapkan dari hati ke hati,
+                selamat ulang tahun, Liliseo.</p>
+            <p>Ketika melihat perjalanan hidupmu, aku melihat sosok yang terus tumbuh, belajar, dan menjadi versi yang
+                lebih baik dari hari ke hari. Kamu adalah contoh nyata bahwa kehidupan yang bermakna dibangun dari
+                keputusan-keputusan kecil setiap harinya.</p>
+            <p>Semoga kebahagiaan bukan hanya datang pada hari istimewa ini, tetapi juga menjadi bagian dari setiap hari
+                hidupmu. Semoga kamu merasakan kedamaian dalam hati, kepercayaan diri dalam menghadapi tantangan, dan
+                keberanian untuk bermimpi lebih besar.</p>
+            <p>Aku berdoa agar rezekimu selalu lancar, terbuka peluang-peluang indah di setiap langkah, dan usahamu
+                selalu diberikan hasil yang maksimal. Semoga Tuhan memberikan kemudahan dalam setiap urusan, baik dalam
+                pendidikan, karier, maupun kehidupan pribadimu.</p>
+            <p>Terima kasih telah menjadi pribadi yang kuat, baik, dan selalu berusaha melakukan hal terbaik. Terima
+                kasih karena dengan kehadiranmu, dunia ini menjadi lebih warna, lebih hangat, dan lebih bermakna bagi
+                banyak orang.</p>
+            <p style="margin-top:30px;font-weight:600;">Dengan tulus dan penuh cinta,<br>Orang-orang yang menyayangimu
+                💖</p>
         </div>
     </section>
+
     <section class="wish-section" id="wishSection">
         <h2>⭐ Bintang Harapan</h2>
         <div class="stars-grid" id="starsGrid"></div>
-        <div class="wish-text" id="wishText"><p id="wishMessage"></p></div>
+        <div class="wish-text" id="wishText">
+            <p id="wishMessage"></p>
+        </div>
     </section>
+
     <section class="ending" id="ending">
-        <h2>💖 Terima Kasih Liliseo 💖</h2>
+        <h2>💖 Selamat Ulang Tahun Liliseo 💖</h2>
         <p>Karena telah menjadi pribadi yang luar biasa</p>
-        <h3 style="margin-top:40px;font-size:1.5rem;color:#FFD6E7;">🎂 Selamat Ulang Tahun ke-22 🎂</h3>
+        <h3 style="margin-top:40px;font-size:1.5rem;color:#FFD6E7;">🎂 Usia 22 Tahun - Dimulai Petualangan Baru 🎂</h3>
     </section>
+
     <div class="photo-popup" id="photoPopup">
         <div class="popup-content">
             <span class="popup-close" onclick="closePopup()">✕</span>
-            <img src="" id="popupImg" class="popup-img" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23FFD6E7%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2224%22 fill=%22%23c2185b%22%3E❤️ Photo Loading ❤️%3C/text%3E%3C/svg%3E'">
+            <img src="" id="popupImg" class="popup-img"
+                onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22300%22%3E%3Crect fill=%22%23FFD6E7%22 width=%22400%22 height=%22300%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 font-size=%2224%22 fill=%22%23c2185b%22%3E❤️ Loading ❤️%3C/text%3E%3C/svg%3E'">
             <div class="popup-title" id="popupTitle"></div>
             <div class="popup-desc" id="popupDesc"></div>
         </div>
     </div>
-    <audio id="birthdayMusic" preload="auto"><source src="musik/jamrud.mp3" type="audio/mpeg"></audio>
+
+    <audio id="birthdayMusic" preload="auto">
+        <source src="musik/jamrud.mp3" type="audio/mpeg">
+    </audio>
     <button id="backToTop" onclick="scrollToTop()">⬆</button>
     <button id="musicBtn" onclick="toggleMusic()">🎵</button>
     <div class="volume-control" id="volumeControl">
-        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50" oninput="setVolume(this.value)">
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50"
+            oninput="setVolume(this.value)">
     </div>
-    <script>const photos=[];for(let i=1;i<=25;i++)photos.push({src:`image/foto${i}.jpg`,title:`Kenangan Indah #${i}`,desc:`Momen spesial yang menyimpan ribuan senyuman dan kebahagiaan bersama.`});for(let i=1;i<=5;i++)photos.push({src:`image/foto${i}.jpg`,title:`Kenangan Istimewa #${25+i}`,desc:`Setiap detik bersama adalah hadiah yang sangat berharga.`});const wishes=["Semoga selalu sehat jasmani dan rohani","Semoga panjang umur dan panjang amal","Semoga dimudahkan segala urusan","Semoga rezekimu berlimpah setiap hari","Semoga semua impianmu tercapai dengan indah","Semoga selalu bahagia dan tersenyum","Semoga selalu dikelilingi orang-orang baik","Semoga diberikan keberkahan dalam setiap langkah","Tetap semangat menghadapi setiap tantangan","Kamu lebih kuat dari yang kamu kira","Setiap hari adalah kesempatan baru untuk bersinar"];let selectedPhotos=[],isPlaying=!1;const canvas=document.getElementById('galaxyCanvas'),ctx=canvas.getContext('2d');canvas.width=window.innerWidth;canvas.height=window.innerHeight;window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=window.innerHeight});function drawGalaxy(){ctx.fillStyle='rgba(10,14,39,0.1)';ctx.fillRect(0,0,canvas.width,canvas.height);ctx.fillStyle='rgba(255,255,255,0.6)';for(let i=0;i<200;i++){const x=Math.sin(i)*canvas.width*0.5+canvas.width*0.5,y=Math.cos(i*1.5)*canvas.height*0.5+canvas.height*0.5,size=Math.sin(i*0.1)*2+1;ctx.fillRect(x,y,size,size)}const gradient=ctx.createRadialGradient(canvas.width*0.5,canvas.height*0.5,0,canvas.width*0.5,canvas.height*0.5,canvas.width);gradient.addColorStop(0,'rgba(255,182,217,0.05)');gradient.addColorStop(1,'rgba(255,182,217,0)');ctx.fillStyle=gradient;ctx.fillRect(0,0,canvas.width,canvas.height)}function animateGalaxy(){drawGalaxy();requestAnimationFrame(animateGalaxy)}animateGalaxy();function createPhotoOrbs(){const container=document.getElementById('galaxyContainer');photos.forEach((photo,index)=>{const orb=document.createElement('div');orb.className='photo-orb';orb.style.backgroundImage=`url('${photo.src}')`;const angle=index/photos.length*Math.PI*2,radius=150+(index%3)*80,x=Math.cos(angle)*radius,y=Math.sin(angle)*radius;orb.style.left=`calc(50% + ${x}px)`;orb.style.top=`calc(50vh + ${y}px)`;orb.style.animationDelay=`${index*0.15}s`;orb.onclick=e=>{e.stopPropagation();showPhotoPopup(photo);addToConstellation(index,orb)};container.appendChild(orb)})}function showPhotoPopup(photo){document.getElementById('popupImg').src=photo.src;document.getElementById('popupTitle').textContent=photo.title;document.getElementById('popupDesc').textContent=photo.desc;document.getElementById('photoPopup').classList.add('active')}function closePopup(){document.getElementById('photoPopup').classList.remove('active')}function addToConstellation(index,element){if(selectedPhotos.length>=2)selectedPhotos=[];selectedPhotos.push({index,element});if(selectedPhotos.length===2){const p1=selectedPhotos[0].element,p2=selectedPhotos[1].element,line=document.createElement('div');line.style.position='fixed';line.style.pointerEvents='none';line.style.zIndex='5';const x1=p1.offsetLeft+40,y1=p1.offsetTop+40,x2=p2.offsetLeft+40,y2=p2.offsetTop+40,dist=Math.sqrt((x2-x1)**2+(y2-y1)**2),angle=Math.atan2(y2-y1,x2-x1);line.style.width=dist+'px';line.style.height='2px';line.style.background='linear-gradient(90deg,#FFD6E7,#FFB6C1)';line.style.left=x1+'px';line.style.top=y1+'px';line.style.transform=`rotate(${angle}rad)`;line.style.transformOrigin='0 0';line.style.boxShadow='0 0 10px rgba(255,182,217,0.6)';line.style.animation='fadeOut 3s ease forwards';document.body.appendChild(line);setTimeout(()=>line.remove(),3000)}}function startJourney(){document.body.classList.add('scrollable');document.getElementById('landing').style.opacity='0';const audio=document.getElementById('birthdayMusic');audio.volume=0.5;audio.play().catch(e=>console.log('Auto-play blocked'));document.getElementById('musicBtn').textContent='⏸';isPlaying=!0;setTimeout(()=>{document.getElementById('landing').style.display='none';createPhotoOrbs();addParticles()},500)}function addParticles(){setInterval(()=>{const star=document.createElement('div');star.style.position='fixed';star.style.width='2px';star.style.height='100px';star.style.background='linear-gradient(to bottom,#FFD6E7,transparent)';star.style.top=Math.random()*window.innerHeight+'px';star.style.left='-10px';star.style.zIndex='3';star.style.animation='shootingStar 2s linear';star.style.pointerEvents='none';document.body.appendChild(star);setTimeout(()=>star.remove(),2000)},3000)}function toggleMusic(){const audio=document.getElementById('birthdayMusic'),btn=document.getElementById('musicBtn'),volumeControl=document.getElementById('volumeControl');if(audio.paused){audio.play().catch(e=>console.log('Play error'));isPlaying=!0;btn.textContent='⏸';volumeControl.classList.add('show')}else{audio.pause();isPlaying=!1;btn.textContent='🎵';volumeControl.classList.remove('show')}}function setVolume(value){document.getElementById('birthdayMusic').volume=value/100}window.addEventListener('scroll',()=>{document.getElementById('backToTop').classList.toggle('show',window.pageYOffset>500)});function scrollToTop(){window.scrollTo({top:0,behavior:'smooth'})}function createWishStars(){const grid=document.getElementById('starsGrid');for(let i=0;i<8;i++){const star=document.createElement('div');star.className='star-wish';star.textContent='⭐';star.onclick=()=>showWish();grid.appendChild(star)}}function showWish(){const wish=wishes[Math.floor(Math.random()*wishes.length)],wishText=document.getElementById('wishText');document.getElementById('wishMessage').textContent=wish;wishText.classList.add('active');setTimeout(()=>wishText.classList.remove('active'),3000)}function triggerEnding(){for(let i=0;i<50;i++){const confetti=document.createElement('div');confetti.style.position='fixed';confetti.style.width='10px';confetti.style.height='10px';confetti.style.background=['#FFD6E7','#FFB6C1','#FFC1D6'][Math.floor(Math.random()*3)];confetti.style.left=Math.random()*window.innerWidth+'px';confetti.style.top='-10px';confetti.style.zIndex='3';confetti.style.animation=`confetti ${3+Math.random()*2}s linear`;confetti.style.pointerEvents='none';document.body.appendChild(confetti);setTimeout(()=>confetti.remove(),5000)}for(let i=0;i<30;i++)setTimeout(()=>{const heart=document.createElement('div');heart.textContent='❤️';heart.style.position='fixed';heart.style.left=Math.random()*window.innerWidth+'px';heart.style.top=window.innerHeight+'px';heart.style.fontSize='2rem';heart.style.zIndex='3';heart.style.animation=`heartFall ${4+Math.random()*2}s ease-in`;heart.style.pointerEvents='none';document.body.appendChild(heart);setTimeout(()=>heart.remove(),6000)},i*100)}const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{entry.isIntersecting&&(entry.target.style.opacity='1',entry.target.style.transform='translateY(0)','ending'===entry.target.id&&triggerEnding())})},{threshold:0.5});document.querySelectorAll('.checkpoint,.letter-section,.wish-section,.ending').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='all 0.8s ease';observer.observe(el)});document.addEventListener('mousemove',e=>{if(Math.random()<0.1){const trail=document.createElement('div');trail.textContent='✨';trail.style.position='fixed';trail.style.left=e.clientX+'px';trail.style.top=e.clientY+'px';trail.style.fontSize='1.5rem';trail.style.pointerEvents='none';trail.style.zIndex='3';trail.style.opacity='0.5';trail.style.animation='fadeOut 1s ease';document.body.appendChild(trail);setTimeout(()=>trail.remove(),1000)}});createWishStars();document.getElementById('volumeControl').classList.add('show');</script>
+
+    <script>
+        const photos = [];
+        for (let i = 1; i <= 25; i++) {
+            photos.push({
+                src: `image/foto${i}.jpg`,
+                title: `Kenangan Indah #${i}`,
+                desc: `Momen spesial yang menyimpan ribuan senyuman dan kebahagiaan bersama.`,
+                index: i
+            });
+        }
+
+        const wishes = [
+            "Semoga selalu sehat jasmani dan rohani",
+            "Semoga panjang umur dan panjang amal",
+            "Semoga dimudahkan segala urusan",
+            "Semoga rezekimu berlimpah setiap hari",
+            "Semoga semua impianmu tercapai dengan indah",
+            "Semoga selalu bahagia dan tersenyum",
+            "Semoga selalu dikelilingi orang-orang baik",
+            "Semoga diberikan keberkahan dalam setiap langkah",
+            "Tetap semangat menghadapi setiap tantangan",
+            "Kamu lebih kuat dari yang kamu kira",
+            "Setiap hari adalah kesempatan baru untuk bersinar",
+            "Mimpi besar, kerja keras, percaya Tuhan",
+            "Kebahagiaan sejati datang dari dalam hati",
+            "Kamu adalah anugerah bagi dunia ini"
+        ];
+
+        let isPlaying = false;
+        let journeyStarted = false;
+        let scrollProgress = 0;
+        let parallaxOffset = 0;
+
+        // Canvas Setup
+        const canvas = document.getElementById('galaxyCanvas');
+        const ctx = canvas.getContext('2d');
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+
+        window.addEventListener('resize', () => {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        });
+
+        // Galaxy Background with Parallax
+        function drawGalaxy() {
+            ctx.fillStyle = 'rgba(10,14,39,0.15)';
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Stars with parallax depth
+            ctx.fillStyle = 'rgba(255,255,255,0.7)';
+            for (let i = 0; i < 200; i++) {
+                const x = Math.sin(i * 0.5) * canvas.width * 0.6 + canvas.width * 0.5;
+                const y = Math.cos(i * 0.7) * canvas.height * 0.6 + canvas.height * 0.5 + (parallaxOffset * 0.3);
+                const size = Math.sin(i * 0.1) * 2 + 1;
+                ctx.fillRect(x, y, size, size);
+            }
+
+            // Nebula gradient
+            const gradient = ctx.createRadialGradient(canvas.width * 0.5, canvas.height * 0.5, 0, canvas.width * 0.5, canvas.height * 0.5, canvas.width);
+            gradient.addColorStop(0, 'rgba(255,182,217,0.08)');
+            gradient.addColorStop(1, 'rgba(255,182,217,0)');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+        }
+
+        function animateGalaxy() {
+            drawGalaxy();
+            requestAnimationFrame(animateGalaxy);
+        }
+        animateGalaxy();
+
+        // Lazy Load Images
+        function lazyLoadImage(img) {
+            if (!img.dataset.src) return;
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const imageElement = entry.target;
+                        const src = imageElement.dataset.src;
+                        if (src) {
+                            imageElement.src = src;
+                            imageElement.removeAttribute('data-src');
+                            imageElement.classList.remove('photo-item-blur');
+                        }
+                        observer.unobserve(imageElement);
+                    }
+                });
+            }, {rootMargin: '50px'});
+
+            observer.observe(img);
+        }
+
+        // Create Galaxy Grid - SHOW ALL PHOTOS
+        function createGalaxyGrid() {
+            const grid = document.getElementById('galaxyGrid');
+            grid.innerHTML = '';
+
+            photos.forEach((photo, index) => {
+                const item = document.createElement('div');
+                item.className = 'photo-item photo-item-blur';
+                item.style.setProperty('--index', index);
+
+                const img = document.createElement('img');
+                img.dataset.src = photo.src;
+                img.alt = photo.title;
+                img.loading = 'lazy';
+
+                item.appendChild(img);
+                item.onclick = () => showPhotoPopup(photo);
+
+                grid.appendChild(item);
+                lazyLoadImage(img);
+            });
+        }
+
+        // Photo Popup
+        function showPhotoPopup(photo) {
+            document.getElementById('popupImg').src = photo.src;
+            document.getElementById('popupTitle').textContent = photo.title;
+            document.getElementById('popupDesc').textContent = photo.desc;
+            document.getElementById('photoPopup').classList.add('active');
+        }
+
+        function closePopup() {
+            document.getElementById('photoPopup').classList.remove('active');
+        }
+
+        // Wish Stars
+        function createWishStars() {
+            const grid = document.getElementById('starsGrid');
+            for (let i = 0; i < 8; i++) {
+                const star = document.createElement('div');
+                star.className = 'star-wish';
+                star.textContent = '⭐';
+                star.style.setProperty('--index', i);
+                star.onclick = () => showWish();
+                grid.appendChild(star);
+            }
+        }
+
+        function showWish() {
+            const wish = wishes[Math.floor(Math.random() * wishes.length)];
+            const wishText = document.getElementById('wishText');
+            document.getElementById('wishMessage').textContent = wish;
+            wishText.classList.add('active');
+            setTimeout(() => wishText.classList.remove('active'), 3000);
+        }
+
+        // Start Journey
+        function startJourney() {
+            document.body.classList.add('scrollable');
+            journeyStarted = true;
+            const landing = document.getElementById('landing');
+            landing.style.opacity = '0';
+            landing.style.pointerEvents = 'none';
+
+            const audio = document.getElementById('birthdayMusic');
+            audio.volume = 0.5;
+            audio.play().catch(e => console.log('Auto-play blocked'));
+            document.getElementById('musicBtn').textContent = '⏸';
+            isPlaying = true;
+
+            document.getElementById('minimap').classList.add('show');
+
+            setTimeout(() => {
+                landing.style.display = 'none';
+                createGalaxyGrid();
+                addParticles();
+            }, 500);
+        }
+
+        // Particles
+        function addParticles() {
+            setInterval(() => {
+                const star = document.createElement('div');
+                star.style.position = 'fixed';
+                star.style.width = '2px';
+                star.style.height = '100px';
+                star.style.background = 'linear-gradient(to bottom,#FFD6E7,transparent)';
+                star.style.top = Math.random() * window.innerHeight + 'px';
+                star.style.left = '-10px';
+                star.style.zIndex = '3';
+                star.style.animation = 'shootingStar 2s linear';
+                star.style.pointerEvents = 'none';
+                document.body.appendChild(star);
+                setTimeout(() => star.remove(), 2000);
+            }, 3000);
+        }
+
+        // Music Toggle
+        function toggleMusic() {
+            const audio = document.getElementById('birthdayMusic');
+            const btn = document.getElementById('musicBtn');
+            const volumeControl = document.getElementById('volumeControl');
+
+            if (audio.paused) {
+                audio.play().catch(e => console.log('Play error'));
+                isPlaying = true;
+                btn.textContent = '⏸';
+                volumeControl.classList.add('show');
+            } else {
+                audio.pause();
+                isPlaying = false;
+                btn.textContent = '🎵';
+                volumeControl.classList.remove('show');
+            }
+        }
+
+        function setVolume(value) {
+            document.getElementById('birthdayMusic').volume = value / 100;
+        }
+
+        // Scroll Progress & Parallax
+        window.addEventListener('scroll', () => {
+            const totalScroll = document.documentElement.scrollHeight - window.innerHeight;
+            scrollProgress = (window.pageYOffset / totalScroll) * 100;
+            document.getElementById('progressBar').style.width = scrollProgress + '%';
+
+            parallaxOffset = window.pageYOffset;
+
+            const backToTop = document.getElementById('backToTop');
+            backToTop.classList.toggle('show', window.pageYOffset > 500);
+
+            updatePhotoParallax();
+        }, {passive: true});
+
+        function updatePhotoParallax() {
+            const photos = document.querySelectorAll('.photo-item');
+            photos.forEach((photo, index) => {
+                const rect = photo.getBoundingClientRect();
+                const depth = (index % 3 + 1) * 0.05;
+                photo.style.transform = `translateY(${window.pageYOffset * depth}px)`;
+            });
+        }
+
+        function scrollToTop() {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        }
+
+        function scrollToSection(id) {
+            const section = document.getElementById(id);
+            if (section) {
+                section.scrollIntoView({behavior: 'smooth'});
+            }
+        }
+
+        // Grand Finale
+        function triggerEnding() {
+            // Confetti
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.width = '10px';
+                confetti.style.height = '10px';
+                confetti.style.background = ['#FFD6E7', '#FFB6C1', '#FFC1D6'][Math.floor(Math.random() * 3)];
+                confetti.style.left = Math.random() * window.innerWidth + 'px';
+                confetti.style.top = '-10px';
+                confetti.style.zIndex = '3';
+                confetti.style.animation = `confetti ${3 + Math.random() * 2}s linear`;
+                confetti.style.pointerEvents = 'none';
+                document.body.appendChild(confetti);
+                setTimeout(() => confetti.remove(), 5000);
+            }
+
+            // Hearts
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.textContent = '❤️';
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * window.innerWidth + 'px';
+                    heart.style.top = window.innerHeight + 'px';
+                    heart.style.fontSize = '2rem';
+                    heart.style.zIndex = '3';
+                    heart.style.animation = `heartFall ${4 + Math.random() * 2}s ease-in`;
+                    heart.style.pointerEvents = 'none';
+                    document.body.appendChild(heart);
+                    setTimeout(() => heart.remove(), 6000);
+                }, i * 100);
+            }
+        }
+
+        // Scroll Reveal
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+
+                    if (entry.target.id === 'ending') {
+                        triggerEnding();
+                    }
+                }
+            });
+        }, {threshold: 0.3});
+
+        document.querySelectorAll('.checkpoint, .letter-section, .wish-section, .ending').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(40px)';
+            el.style.transition = 'all 0.8s ease';
+            observer.observe(el);
+        });
+
+        // Mouse Trail
+        document.addEventListener('mousemove', e => {
+            if (journeyStarted && Math.random() < 0.05) {
+                const trail = document.createElement('div');
+                trail.textContent = '✨';
+                trail.style.position = 'fixed';
+                trail.style.left = e.clientX + 'px';
+                trail.style.top = e.clientY + 'px';
+                trail.style.fontSize = '1.5rem';
+                trail.style.pointerEvents = 'none';
+                trail.style.zIndex = '3';
+                trail.style.opacity = '0.6';
+                trail.style.animation = 'fadeOut 1s ease';
+                document.body.appendChild(trail);
+                setTimeout(() => trail.remove(), 1000);
+            }
+        });
+
+        // Initialize
+        createWishStars();
+    </script>
 </body>
+
 </html>
