@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun ke-22 Liliseo 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800;900&display=swap"
+        rel="stylesheet">
+
+    <style>
+        /* RESET DAN GLOBAL STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        html {
+            scroll-behavior: smooth
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #FFD6E7 0%, #FFC1D6 25%, #FFB6C1 50%, #FFC1D6 75%, #FFD6E7 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 20s ease infinite;
+            color: #5d4e6d;
+            overflow-x: hidden;
+            line-height: 1.6;
+            min-height: 100vh;
+            position: relative
+        }
+
+        /* ANIMASI */
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%
+            }
+
+            50% {
+                background-position: 100% 50%
+            }
+
+            100% {
+                background-position: 0% 50%
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes floatHeart {
+            0% {
+                opacity: 1;
+                transform: translateY(0) translateX(0) scale(1)
+            }
+
+            50% {
+                opacity: 1;
+                transform: translateY(-30px) translateX(15px) scale(1.1)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(-150px) translateX(-20px) scale(0.5)
+            }
+        }
+
+        @keyframes sakuraFall {
+            0% {
+                opacity: 1;
+                transform: translateY(-100px) rotateZ(0deg)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotateZ(360deg)
+            }
+        }
+
+        @keyframes sparkle {
+
+            0%,
+            100% {
+                opacity: 0.3;
+                transform: scale(0)
+            }
+
+            50% {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        @keyframes confettiFall {
+            0% {
+                opacity: 1;
+                transform: translateY(0) rotateZ(0deg)
+            }
+
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotateZ(720deg)
+            }
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                transform: scale(1)
+            }
+
+            50% {
+                transform: scale(1.05)
+            }
+        }
+
+        @keyframes glow {
+
+            0%,
+            100% {
+                box-shadow: 0 0 10px rgba(255, 182, 217, 0.5)
+            }
+
+            50% {
+                box-shadow: 0 0 30px rgba(255, 182, 217, 0.9)
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(-50px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(50px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0)
+            }
+        }
+
+        @keyframes scaleUp {
+            from {
+                opacity: 0;
+                transform: scale(0.8)
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1)
+            }
+        }
+
+        /* LAYOUT */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px
+        }
+
+        section {
+            padding: 80px 0
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: fadeInDown 1s ease-out;
+            background: linear-gradient(180deg, rgba(255, 214, 231, 0.3) 0%, rgba(255, 182, 217, 0.2) 100%)
+        }
+
+        .hero-content {
+            z-index: 2;
+            animation: fadeInUp 1.2s ease-out
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 10vw, 5rem);
+            color: #c2185b;
+            margin-bottom: 15px;
+            font-weight: 900;
+            text-shadow: 3px 3px 6px rgba(193, 24, 91, 0.15);
+            animation: pulse 3s ease-in-out infinite
+        }
+
+        .hero .name {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            color: #e91e63;
+            margin: 10px 0;
+            font-weight: 800
+        }
+
+        .hero p {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            color: #ad1457;
+            margin: 30px 0 50px 0;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto
+        }
+
+        .hero-btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #FFB6C1 0%, #FFC1D6 100%);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            border: 2px solid #c2185b;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(193, 24, 91, 0.2);
+            animation: scaleUp 1.4s ease-out
+        }
+
+        .hero-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 45px rgba(193, 24, 91, 0.35);
+            background: linear-gradient(135deg, #FFC1D6 0%, #FFD6E7 100%)
+        }
+
+        /* GALLERY */
+        .gallery-section {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 25px;
+            padding: 80px 40px;
+            margin: 80px auto;
+            max-width: 1300px;
+            animation: fadeInUp 1.4s ease-out
+        }
+
+        .gallery-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            color: #c2185b;
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: 900
+        }
+
+        .gallery-section .subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: #ad1457;
+            margin-bottom: 50px;
+            font-style: italic;
+            font-weight: 300
+        }
+
+        .gallery-masonry {
+            column-count: 4;
+            column-gap: 25px
+        }
+
+        @media(max-width:1200px) {
+            .gallery-masonry {
+                column-count: 3
+            }
+        }
+
+        @media(max-width:768px) {
+            .gallery-masonry {
+                column-count: 2
+            }
+        }
+
+        @media(max-width:500px) {
+            .gallery-masonry {
+                column-count: 1
+            }
+        }
+
+        .gallery-item {
+            position: relative;
+            break-inside: avoid;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.4s ease;
+            box-shadow: 0 8px 25px rgba(255, 182, 217, 0.3);
+            animation: fadeInUp 0.6s ease-out forwards;
+            opacity: 0
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.5s ease
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 50px rgba(255, 182, 217, 0.5)
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.08)
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(255, 182, 217, 0.4), rgba(193, 24, 91, 0.4));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1
+        }
+
+        /* TIMELINE */
+        .timeline-section {
+            animation: fadeInUp 1.6s ease-out
+        }
+
+        .timeline-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            color: #c2185b;
+            text-align: center;
+            margin-bottom: 80px;
+            font-weight: 900
+        }
+
+        .timeline-container {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative
+        }
+
+        .timeline-container::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(180deg, #FFB6C1 0%, #FFC1D6 100%)
+        }
+
+        .timeline-item {
+            margin-bottom: 50px;
+            animation: slideInLeft 0.8s ease-out forwards;
+            opacity: 0
+        }
+
+        .timeline-item:nth-child(even) {
+            animation: slideInRight 0.8s ease-out forwards
+        }
+
+        .timeline-item:nth-child(1) {
+            animation-delay: 0.2s
+        }
+
+        .timeline-item:nth-child(2) {
+            animation-delay: 0.4s
+        }
+
+        .timeline-item:nth-child(3) {
+            animation-delay: 0.6s
+        }
+
+        .timeline-item:nth-child(4) {
+            animation-delay: 0.8s
+        }
+
+        .timeline-content {
+            width: calc(50% - 20px);
+            padding: 25px 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(255, 182, 217, 0.3);
+            position: relative;
+            transition: all 0.3s ease
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content {
+            margin-left: 0;
+            margin-right: auto
+        }
+
+        .timeline-item:nth-child(even) .timeline-content {
+            margin-left: auto;
+            margin-right: 0
+        }
+
+        .timeline-content::after {
+            content: '';
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #FFB6C1;
+            border-radius: 50%;
+            top: 50%;
+            transform: translateY(-50%);
+            border: 4px solid #FFD6E7
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            right: -50px
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::after {
+            left: -50px
+        }
+
+        .timeline-content h3 {
+            font-size: 1.3rem;
+            color: #c2185b;
+            margin-bottom: 10px;
+            font-weight: 700
+        }
+
+        .timeline-content p {
+            color: #5d4e6d;
+            font-size: 0.95rem;
+            line-height: 1.6
+        }
+
+        /* LETTER */
+        .letter-section {
+            animation: fadeInUp 1.8s ease-out
+        }
+
+        .letter-card {
+            background: white;
+            border-radius: 25px;
+            padding: 60px 50px;
+            max-width: 900px;
+            margin: 0 auto;
+            box-shadow: 0 20px 60px rgba(255, 182, 217, 0.25);
+            border-left: 8px solid #FFB6C1;
+            animation: fadeInUp 2s ease-out
+        }
+
+        .letter-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            color: #c2185b;
+            margin-bottom: 30px;
+            text-align: center;
+            font-weight: 900
+        }
+
+        .letter-card p {
+            font-size: 1.05rem;
+            color: #5d4e6d;
+            line-height: 2;
+            text-align: justify;
+            font-weight: 300;
+            margin-bottom: 20px
+        }
+
+        /* WISHES */
+        .wishes-section {
+            animation: fadeInUp 2.2s ease-out
+        }
+
+        .wishes-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            color: #c2185b;
+            text-align: center;
+            margin-bottom: 60px;
+            font-weight: 900
+        }
+
+        .wishes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1300px;
+            margin: 0 auto
+        }
+
+        .wish-card {
+            background: linear-gradient(135deg, #FFE5D4 0%, #FFD6E7 50%, #FFC1D6 100%);
+            padding: 40px 30px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(255, 182, 217, 0.25);
+            transition: all 0.3s ease;
+            animation: fadeInUp 2.4s ease-out forwards;
+            opacity: 0;
+            border: 2px solid rgba(255, 255, 255, 0.5)
+        }
+
+        .wish-card:nth-child(1) {
+            animation-delay: 0.1s
+        }
+
+        .wish-card:nth-child(2) {
+            animation-delay: 0.2s
+        }
+
+        .wish-card:nth-child(3) {
+            animation-delay: 0.3s
+        }
+
+        .wish-card:nth-child(4) {
+            animation-delay: 0.4s
+        }
+
+        .wish-card:nth-child(5) {
+            animation-delay: 0.5s
+        }
+
+        .wish-card:nth-child(6) {
+            animation-delay: 0.6s
+        }
+
+        .wish-card:nth-child(7) {
+            animation-delay: 0.7s
+        }
+
+        .wish-card:nth-child(8) {
+            animation-delay: 0.8s
+        }
+
+        .wish-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 50px rgba(255, 182, 217, 0.4);
+            animation: glow 2s ease-in-out infinite
+        }
+
+        .wish-card p {
+            font-size: 1.15rem;
+            color: #c2185b;
+            font-weight: 600;
+            line-height: 1.8
+        }
+
+        /* MOTIVATION */
+        .motivation-section {
+            text-align: center;
+            padding: 100px 40px;
+            background: linear-gradient(135deg, rgba(255, 214, 231, 0.5), rgba(255, 192, 203, 0.5));
+            border-radius: 25px;
+            margin: 80px auto;
+            max-width: 1100px;
+            animation: fadeInUp 2.6s ease-out;
+            border: 2px solid rgba(255, 182, 217, 0.3)
+        }
+
+        .motivation-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 8vw, 4rem);
+            color: #c2185b;
+            margin-bottom: 50px;
+            font-weight: 900;
+            animation: pulse 3s ease-in-out infinite
+        }
+
+        .motivation-text {
+            font-size: 1.15rem;
+            color: #ad1457;
+            line-height: 2.2;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+            white-space: pre-wrap
+        }
+
+        /* BUTTONS */
+        #backToTop {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #FFB6C1 0%, #FFC1D6 100%);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            cursor: pointer;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 25px rgba(193, 24, 91, 0.3);
+            transition: all 0.3s ease;
+            z-index: 100;
+            animation: fadeInUp 0.5s ease-out
+        }
+
+        #backToTop:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(193, 24, 91, 0.5)
+        }
+
+        #backToTop.show {
+            display: flex
+        }
+
+        .music-player {
+            position: fixed;
+            bottom: 110px;
+            right: 40px;
+            background: white;
+            padding: 15px;
+            border-radius: 50%;
+            box-shadow: 0 8px 25px rgba(193, 24, 91, 0.2);
+            cursor: pointer;
+            z-index: 99;
+            transition: all 0.3s ease
+        }
+
+        .music-player:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 35px rgba(193, 24, 91, 0.3)
+        }
+
+        /* FOOTER */
+        .footer {
+            text-align: center;
+            padding: 100px 40px 60px;
+            background: linear-gradient(180deg, rgba(255, 214, 231, 0.5), rgba(255, 192, 203, 0.5));
+            border-top: 2px solid rgba(255, 182, 217, 0.3)
+        }
+
+        .footer h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: #c2185b;
+            margin-bottom: 20px;
+            font-weight: 800;
+            animation: fadeInUp 2.8s ease-out
+        }
+
+        .footer p {
+            font-size: 1.1rem;
+            color: #ad1457;
+            line-height: 1.8;
+            max-width: 700px;
+            margin: 0 auto 15px;
+            font-weight: 300;
+            animation: fadeInUp 3s ease-out
+        }
+
+        .footer .closing-text {
+            font-size: 1.05rem;
+            color: #c2185b;
+            font-weight: 600;
+            margin-top: 30px
+        }
+
+        /* RESPONSIVE */
+        @media(max-width:768px) {
+            section {
+                padding: 50px 0
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 80px 20px
+            }
+
+            .hero h1 {
+                font-size: 2rem
+            }
+
+            .gallery-section {
+                padding: 50px 20px;
+                margin: 50px 20px
+            }
+
+            .letter-card {
+                padding: 40px 25px;
+                margin: 20px
+            }
+
+            .wishes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 0 20px
+            }
+
+            .motivation-section {
+                padding: 60px 20px;
+                margin: 50px 20px
+            }
+
+            .timeline-content {
+                width: 100%;
+                margin-left: 80px
+            }
+
+            .timeline-content::after {
+                left: -45px !important
+            }
+
+            #backToTop {
+                width: 45px;
+                height: 45px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 1.2rem
+            }
+
+            .music-player {
+                bottom: 75px;
+                right: 20px
+            }
+
+            .footer {
+                padding: 60px 20px 40px
+            }
+        }
+
+        /* SCROLLBAR */
+        ::-webkit-scrollbar {
+            width: 12px
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 182, 217, 0.1)
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #FFB6C1, #FFC1D6);
+            border-radius: 6px
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🎂 Selamat Ulang Tahun ke-22 🎂</h1>
+            <div class="name">Liliseo 💕</div>
+            <p>Hari ini adalah hari spesial untuk seseorang yang luar biasa.</p>
+            <a href="#letter" class="hero-btn">💌 Buka Pesan Spesial</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- GALLERY -->
+        <section class="gallery-section">
+            <h2>📸 Kenangan Indah Bersamamu</h2>
+            <p class="subtitle">Setiap foto menyimpan cerita, setiap cerita menyimpan kenangan.</p>
+            <div class="gallery-masonry">
+                <div class="gallery-item" style="animation-delay:0.1s;"><img src="image/foto1.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.2s;"><img src="image/foto2.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.3s;"><img src="image/foto3.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.4s;"><img src="image/foto4.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.5s;"><img src="image/foto5.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.6s;"><img src="image/foto6.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.7s;"><img src="image/foto7.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.8s;"><img src="image/foto8.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:0.9s;"><img src="image/foto9.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1s;"><img src="image/foto10.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.1s;"><img src="image/foto11.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.2s;"><img src="image/foto12.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.3s;"><img src="image/foto13.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.4s;"><img src="image/foto14.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.5s;"><img src="image/foto15.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.6s;"><img src="image/foto16.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.7s;"><img src="image/foto17.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.8s;"><img src="image/foto18.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:1.9s;"><img src="image/foto19.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2s;"><img src="image/foto20.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2.1s;"><img src="image/foto21.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2.2s;"><img src="image/foto22.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2.3s;"><img src="image/foto23.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2.4s;"><img src="image/foto24.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <div class="gallery-item" style="animation-delay:2.5s;"><img src="image/foto25.jpg" alt="Kenangan">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TIMELINE -->
+        <section class="timeline-section">
+            <h2>🌸 Perjalanan Hidupmu</h2>
+            <div class="timeline-container">
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>🌸 Masa Kecil</h3>
+                        <p>Penuh dengan kepolosan, tawa yang indah, dan mimpi-mimpi sederhana yang tulus.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>🌸 Masa Remaja</h3>
+                        <p>Waktu untuk menemukan diri, belajar menjadi lebih kuat, dan mengenal dunia dengan perspektif
+                            baru.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>🌸 Menjadi Pribadi Hebat</h3>
+                        <p>Berkembang menjadi sosok yang berwarna, berkarakter, dan menginspirasi banyak orang di
+                            sekitar.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <h3>🌸 Usia 22 Tahun Hari Ini</h3>
+                        <p>Langkah baru menuju masa depan yang lebih cerah, penuh peluang, dan penuh berkah.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- LETTER -->
+        <section class="letter-section" id="letter">
+            <div class="letter-card">
+                <h2>💌 Surat Ulang Tahun Untukmu</h2>
+                <p>Liliseo yang Luar Biasa,</p>
+                <p>Hari ini adalah hari istimewa untuk merayakan kehadiran seorang pribadi yang begitu berharga dalam
+                    kehidupan kita semua. Hari ini kamu memasuki usia ke-22, dan aku ingin mengucapkan dari hati ke
+                    hati, selamat ulang tahun, Liliseo. Semoga hari ini membawa senyuman terpanjang dan kebahagiaan
+                    terdalam untukmu.</p>
+                <p>Ketika melihat perjalanan hidupmu, aku melihat sosok yang terus tumbuh, belajar, dan menjadi versi
+                    yang lebih baik dari hari ke hari. Kamu adalah contoh nyata bahwa kehidupan yang bermakna dibangun
+                    dari keputusan-keputusan kecil setiap harinya, dari kesabaran, dari ketekunan, dan dari hati yang
+                    tulus. Di usia ke-22 ini, aku berdoa semoga Tuhan selalu menjaga kesehatan jasmani dan rohanimu,
+                    agar kamu terus bisa tersenyum, melangkah maju, dan menjalani hidup dengan penuh semangat.</p>
+                <p>Semoga kebahagiaan bukan hanya datang pada hari istimewa ini, tetapi juga menjadi bagian dari setiap
+                    hari hidupmu. Semoga kamu merasakan kedamaian dalam hati, kepercayaan diri dalam menghadapi
+                    tantangan, dan keberanian untuk bermimpi lebih besar. Kehidupan memang penuh dengan kurva-kurva yang
+                    tidak terduga, ada saat bahagia dan ada saat sulit, tetapi itulah yang membuat perjalanan ini indah
+                    dan bermakna.</p>
+                <p>Aku berdoa agar rezekimu selalu lancar, terbuka peluang-peluang indah di setiap langkah, dan usahamu
+                    selalu diberikan hasil yang maksimal. Semoga Tuhan memberikan kemudahan dalam setiap urusan, baik
+                    dalam pendidikan, karier, maupun kehidupan pribadimu. Jalan menuju sukses memang tidak selalu lurus,
+                    tetapi dengan tekad yang kuat dan hati yang ikhlas, semua impianmu pasti akan tercapai.</p>
+                <p>Saat ini usia 22 tahun adalah waktu yang sangat berharga untuk membangun fondasi kehidupan yang kuat.
+                    Terus belajar, terus berkembang, dan jangan pernah berhenti untuk bermimpi. Terima kasih telah
+                    menjadi pribadi yang kuat, baik, dan selalu berusaha melakukan hal terbaik. Terima kasih karena
+                    dengan kehadiranmu, dunia ini menjadi lebih warna, lebih hangat, dan lebih bermakna bagi banyak
+                    orang.</p>
+                <p>Saya harap tahun ini menjadi tahun yang penuh dengan keberkahan, kebahagiaan, cinta, dan berbagai
+                    pencapaian indah yang benar-benar layak kamu dapatkan. Harap juga kamu selalu dikelilingi oleh
+                    orang-orang baik yang mendukung setiap langkahmu, dan semoga kamu selalu percaya pada dirimu sendiri
+                    bahwa kamu mampu.</p>
+                <p>Ingatlah, bahwa setiap orang memiliki cerita yang unik dan berharga. Ceritamu adalah petualangan yang
+                    indah, dan masa depanmu adalah kanvas kosong yang siap untuk dilukis dengan warna-warna kesuksesan
+                    dan kebahagiaan. Jangan pernah menyerah, tetaplah kuat, dan teruslah menjadi inspirasi bagi
+                    orang-orang di sekelilingmu.</p>
+                <p>Dengan penuh doa, harapan, dan doa-doa terbaik untuk perjalananmu ke depan, aku mengucapkan selamat
+                    ulang tahun yang ke-22, Liliseo. Semoga semua doa baik menyertaimu hari ini dan selamanya. 💖</p>
+                <p>Dengan tulus dan penuh cinta,<br>Orang-orang yang menyayangimu</p>
+            </div>
+        </section>
+
+        <!-- WISHES -->
+        <section class="wishes-section">
+            <h2>🙏 Doa dan Harapan Untukmu</h2>
+            <div class="wishes-grid">
+                <div class="wish-card">
+                    <p>🤲 Semoga selalu sehat jasmani dan rohani</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga panjang umur dan panjang amal</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga dimudahkan segala urusan</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga rezekinya berlimpah setiap hari</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga semua impian tercapai dengan indah</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga selalu bahagia dan tersenyum</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga selalu dikelilingi orang-orang baik</p>
+                </div>
+                <div class="wish-card">
+                    <p>🤲 Semoga diberikan keberkahan dalam setiap langkah</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- MOTIVATION -->
+        <section class="motivation-section">
+            <h2>✨ Tetap Semangat Liliseo ✨</h2>
+            <div class="motivation-text">Jangan takut berjalan pelan.
+                Jangan takut memulai kembali.
+                Jangan takut menghadapi tantangan.
+
+                Karena setiap langkah kecil yang kamu ambil hari ini adalah bagian dari perjalanan menuju masa depan
+                yang indah.
+
+                Tetaplah tersenyum.
+                Tetaplah kuat.
+                Tetaplah percaya pada dirimu sendiri.
+
+                Karena kamu jauh lebih hebat daripada yang kamu kira. 🌟</div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <h3>💖 Terima Kasih Telah Menjadi Bagian Dari Cerita Kami</h3>
+            <p>Dibuat dengan penuh doa, rasa syukur, dan harapan terbaik untuk Liliseo di usia ke-22 tahun.</p>
+            <p class="closing-text">Semoga tahun ini menjadi salah satu tahun terbaik dalam hidupmu. 💕</p>
+        </footer>
+    </div>
+
+    <!-- AUDIO -->
+    <audio id="birthdayMusic" preload="auto">
+        <source src="musik/jamrud.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- BUTTONS -->
+    <button id="backToTop" title="Kembali ke Atas">⬆</button>
+    <div class="music-player" id="musicBtn" title="Putar Musik">🎵</div>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        window.addEventListener('load', () => {
+            const heartInterval = setInterval(createFloatingHeart, 500);
+            setTimeout(() => clearInterval(heartInterval), 15000);
+            const sakuraInterval = setInterval(createSakuraPetal, 300);
+            setTimeout(() => clearInterval(sakuraInterval), 12000);
+            const confettiInterval = setInterval(createConfetti, 100);
+            setTimeout(() => clearInterval(confettiInterval), 4000);
+        });
+
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.top = '100%';
+            heart.style.fontSize = Math.random() * 25 + 20 + 'px';
+            heart.style.opacity = '1';
+            heart.style.pointerEvents = 'none';
+            heart.style.animation = `floatHeart ${3 + Math.random() * 2}s ease-out forwards`;
+            heart.style.zIndex = '1';
+            document.body.appendChild(heart);
+            setTimeout(() => heart.remove(), 5000);
+        }
+
+        function createSakuraPetal() {
+            const petal = document.createElement('div');
+            petal.innerHTML = ['🌸', '✨', '💗'][Math.floor(Math.random() * 3)];
+            petal.style.position = 'fixed';
+            petal.style.left = Math.random() * 100 + '%';
+            petal.style.top = '-50px';
+            petal.style.fontSize = Math.random() * 15 + 15 + 'px';
+            petal.style.pointerEvents = 'none';
+            petal.style.animation = `sakuraFall ${5 + Math.random() * 3}s linear forwards`;
+            petal.style.zIndex = '1';
+            document.body.appendChild(petal);
+            setTimeout(() => petal.remove(), 8000);
+        }
+
+        function createSparkle(x, y) {
+            const sparkle = document.createElement('div');
+            sparkle.innerHTML = '✨';
+            sparkle.style.position = 'fixed';
+            sparkle.style.left = x + 'px';
+            sparkle.style.top = y + 'px';
+            sparkle.style.fontSize = Math.random() * 20 + 15 + 'px';
+            sparkle.style.pointerEvents = 'none';
+            sparkle.style.animation = `sparkle 1s ease-out forwards`;
+            document.body.appendChild(sparkle);
+            setTimeout(() => sparkle.remove(), 1000);
+        }
+
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.innerHTML = ['🎉', '🎊', '🎈', '💖', '⭐', '🌸'][Math.floor(Math.random() * 6)];
+            confetti.style.position = 'fixed';
+            confetti.style.left = Math.random() * 100 + '%';
+            confetti.style.top = '-50px';
+            confetti.style.fontSize = Math.random() * 25 + 20 + 'px';
+            confetti.style.pointerEvents = 'none';
+            confetti.style.animation = `confettiFall ${3 + Math.random() * 2}s linear forwards`;
+            confetti.style.zIndex = '1';
+            document.body.appendChild(confetti);
+            setTimeout(() => confetti.remove(), 5000);
+        }
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({behavior: 'smooth'});
+            });
+        });
+
+        document.addEventListener('click', (e) => {
+            createSparkle(e.clientX, e.clientY);
+            createFloatingHeart();
+        });
+
+        document.addEventListener('dblclick', () => {
+            for (let i = 0; i < 8; i++)setTimeout(() => createFloatingHeart(), i * 80);
+        });
+
+        const observerOptions = {threshold: 0.15, rootMargin: '0px 0px -100px 0px'};
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.wish-card, .gallery-item').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        const backToTopBtn = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            backToTopBtn.classList.toggle('show', window.pageYOffset > 300);
+        });
+        backToTopBtn.addEventListener('click', () => {
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+
+        const musicBtn = document.getElementById('musicBtn');
+        const birthdayMusic = document.getElementById('birthdayMusic');
+        musicBtn.addEventListener('click', () => {
+            if (birthdayMusic.paused) {
+                birthdayMusic.play();
+                musicBtn.classList.add('playing');
+            } else {
+                birthdayMusic.pause();
+                musicBtn.classList.remove('playing');
+            }
+        });
+
+        document.querySelectorAll('.wish-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                createSparkle(card.offsetLeft + card.offsetWidth / 2, card.offsetTop + 30);
+            });
+        });
+
+        window.addEventListener('scroll', () => {
+            const scrollY = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) hero.style.backgroundPositionY = scrollY * 0.5 + 'px';
+        });
+
+        console.log('🎉 Website Ulang Tahun Liliseo Premium Berhasil Dimuat! 🎂');
+    </script>
+</body>
+
+</html>
