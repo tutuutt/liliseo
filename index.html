@@ -962,7 +962,7 @@
             observer.observe(img);
         }
 
-        // Create Galaxy Grid - SHOW ALL PHOTOS
+        // Create Galaxy Grid - SHOW ALL PHOTOS with RANDOM SIZES
         function createGalaxyGrid() {
             const grid = document.getElementById('galaxyGrid');
             grid.innerHTML = '';
@@ -971,6 +971,11 @@
                 const item = document.createElement('div');
                 item.className = 'photo-item photo-item-blur';
                 item.style.setProperty('--index', index);
+                
+                // Random size untuk variasi visual
+                const randomSize = 0.75 + Math.random() * 0.55; // 0.75 - 1.3
+                item.style.transform = `scale(${randomSize})`;
+                item.style.transformOrigin = 'center';
 
                 const img = document.createElement('img');
                 img.dataset.src = photo.src;
@@ -1101,7 +1106,12 @@
             photos.forEach((photo, index) => {
                 const rect = photo.getBoundingClientRect();
                 const depth = (index % 3 + 1) * 0.05;
-                photo.style.transform = `translateY(${window.pageYOffset * depth}px)`;
+                const currentScale = window.getComputedStyle(photo).transform;
+                // Combine parallax translateY dengan random scale yang sudah ada
+                const currentTransform = photo.style.transform;
+                const scaleMatch = currentTransform.match(/scale\(([\d.]+)\)/);
+                const scale = scaleMatch ? scaleMatch[1] : 1;
+                photo.style.transform = `scale(${scale}) translateY(${window.pageYOffset * depth}px)`;
             });
         }
 
