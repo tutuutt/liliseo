@@ -995,6 +995,17 @@
         let scrollProgress = 0;
         let parallaxOffset = 0;
 
+        // Reset to top on page load/refresh
+        window.addEventListener('load', () => {
+            window.scrollTo(0, 0);
+            // Juga reset state
+            journeyStarted = false;
+            document.body.classList.remove('scrollable');
+            document.getElementById('landing').style.display = '';
+            document.getElementById('landing').style.opacity = '1';
+            document.getElementById('landing').style.pointerEvents = 'auto';
+        });
+
         // Prevent scroll before journey starts
         function preventScroll(e) {
             e.preventDefault();
