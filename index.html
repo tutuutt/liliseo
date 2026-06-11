@@ -35,6 +35,14 @@
             overflow-y: auto
         }
 
+        html.scroll-lock {
+            overflow: hidden
+        }
+
+        html.scroll-lock body {
+            overflow: hidden
+        }
+
         #galaxyCanvas {
             position: fixed;
             top: 0;
@@ -268,14 +276,28 @@
             cursor: pointer;
             transition: all 0.3s;
             font-weight: 600;
-            animation: zoomIn 1.4s ease;
+            animation: zoomIn 1.4s ease, ctaPulse 2s ease-in-out 1.4s infinite, ctaBounce 2.5s ease-in-out 1.4s infinite;
             box-shadow: 0 0 20px rgba(255, 182, 217, 0.3);
-            will-change: transform
+            will-change: transform;
+            position: relative;
         }
 
         .cta-btn:hover {
-            transform: scale(1.05);
-            box-shadow: 0 0 40px rgba(255, 182, 217, 0.6)
+            transform: scale(1.15) translateY(-5px);
+            box-shadow: 0 0 60px rgba(255, 182, 217, 0.8), 0 0 100px rgba(255, 182, 217, 0.4), inset 0 0 20px rgba(255, 255, 255, 0.3);
+            animation: ctaPulse 1s ease-in-out infinite;
+        }
+
+        .cta-btn::before {
+            content: '';
+            position: absolute;
+            inset: -5px;
+            background: linear-gradient(135deg, #FFB6C1, #FFD6E7);
+            border-radius: 50px;
+            opacity: 0;
+            z-index: -1;
+            animation: ctaPulse 2s ease-in-out 1.4s infinite;
+            filter: blur(15px);
         }
 
         .galaxy-hero {
@@ -760,6 +782,33 @@
                 opacity: 0
             }
         }
+
+        @keyframes ctaPulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 20px rgba(255, 182, 217, 0.3), 0 0 40px rgba(255, 182, 217, 0.1)
+            }
+
+            50% {
+                transform: scale(1.08);
+                box-shadow: 0 0 40px rgba(255, 182, 217, 0.6), 0 0 80px rgba(255, 182, 217, 0.3)
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 20px rgba(255, 182, 217, 0.3), 0 0 40px rgba(255, 182, 217, 0.1)
+            }
+        }
+
+        @keyframes ctaBounce {
+            0%, 100% {
+                transform: translateY(0)
+            }
+
+            50% {
+                transform: translateY(-8px)
+            }
+        }
     </style>
 </head>
 
@@ -813,24 +862,43 @@
     <section class="letter-section" id="letterSection">
         <div class="letter-card">
             <h2>💌 Surat Ulang Tahun Untukmu</h2>
-            <p>Liliseo yang Luar Biasa,</p>
+            <p>Liliseo istri Jaehyun yang ke-999999999,</p>
             <p>Hari ini adalah hari istimewa untuk merayakan kehadiran seorang pribadi yang begitu berharga dalam
-                kehidupan kita semua. Hari ini kamu memasuki usia ke-22, dan aku ingin mengucapkan dari hati ke hati,
-                selamat ulang tahun, Liliseo.</p>
-            <p>Ketika melihat perjalanan hidupmu, aku melihat sosok yang terus tumbuh, belajar, dan menjadi versi yang
-                lebih baik dari hari ke hari. Kamu adalah contoh nyata bahwa kehidupan yang bermakna dibangun dari
-                keputusan-keputusan kecil setiap harinya.</p>
-            <p>Semoga kebahagiaan bukan hanya datang pada hari istimewa ini, tetapi juga menjadi bagian dari setiap hari
-                hidupmu. Semoga kamu merasakan kedamaian dalam hati, kepercayaan diri dalam menghadapi tantangan, dan
-                keberanian untuk bermimpi lebih besar.</p>
-            <p>Aku berdoa agar rezekimu selalu lancar, terbuka peluang-peluang indah di setiap langkah, dan usahamu
-                selalu diberikan hasil yang maksimal. Semoga Tuhan memberikan kemudahan dalam setiap urusan, baik dalam
-                pendidikan, karier, maupun kehidupan pribadimu.</p>
-            <p>Terima kasih telah menjadi pribadi yang kuat, baik, dan selalu berusaha melakukan hal terbaik. Terima
-                kasih karena dengan kehadiranmu, dunia ini menjadi lebih warna, lebih hangat, dan lebih bermakna bagi
-                banyak orang.</p>
-            <p style="margin-top:30px;font-weight:600;">Dengan tulus dan penuh cinta,<br>Orang-orang yang menyayangimu
-                💖</p>
+                kehidupan. Hari ini kamu bertambah usia ke-22, dan aku ingin mengucapkan, selamat ulang tahun, Liliseo.
+                Semoga hari ini membawa senyuman terpanjang dan kebahagiaan
+                terdalam untuk kamu.</p>
+            <p>Sewaktu mendengar berjalan hidupmu, aku melihat sosok yang terus tumbuh, belajar, dan menjadi versi
+                yang lebih baik dari hari ke hari. Kamu adalah contoh nyata bahwa kehidupan yang bermakna dibangun
+                dari keputusan-keputusan kecil setiap harinya, dari kesabaran, dari ketekunan, dan dari hati yang
+                tulus. Di usia ke-22 ini, aku berdoa semoga Allah selalu menjaga kesehatan,
+                agar kamu terus bisa tersenyum, melangkah maju, dan menjalani hidup dengan penuh semangat.</p>
+            <p>Semoga kebahagiaan bukan hanya datang pada hari istimewa ini, tetapi juga menjadi bagian dari setiap
+                hari hidupmu. Semoga kamu merasakan kedamaian dalam hati, kepercayaan diri dalam menghadapi
+                tantangan, dan keberanian untuk bermimpi lebih besar. Kehidupan memang penuh dengan kurva-kurva yang
+                tidak terduga, ada saat bahagia dan ada saat sulit, tetapi itulah yang membuat perjalanan ini indah
+                dan bermakna.</p>
+            <p>Aku berdoa agar rezekinya selalu lancar, terbuka peluang-peluang indah di setiap langkah, dan usahanya
+                selalu diberikan hasil yang maksimal. Semoga Tuhan memberikan kemudahan dalam setiap urusan, baik
+                dalam pendidikan, karier, maupun kehidupan pribadimu. Jalan menuju sukses memang tidak selalu lurus,
+                tetapi dengan tekad yang kuat dan hati yang ikhlas, semua impianmu pasti akan tercapai.</p>
+            <p>Saat ini usia 22 tahun adalah waktu yang sangat berharga untuk membangun fondasi kehidupan yang kuat.
+                Terus belajar, terus berkembang, dan jangan pernah berhenti untuk bermimpi. Terima kasih telah
+                menjadi pribadi yang kuat, baik, dan selalu berusaha melakukan hal terbaik. Terima kasih karena
+                dengan kehadiranmu, dunia ini menjadi lebih warna, lebih hangat, dan lebih bermakna bagi banyak
+                orang.</p>
+            <p>Aku harap tahun ini menjadi tahun yang penuh dengan keberkahan, kebahagiaan, cinta, dan berbagai
+                pencapaian indah yang benar-benar layak kamu dapatkan. Harap juga kamu selalu dikelilingi oleh
+                orang-orang baik yang mendukung setiap langkahmu, dan semoga kamu selalu percaya pada dirimu sendiri
+                bahwa kamu mampu.</p>
+            <p>Ingatlah, bahwa setiap orang memiliki cerita yang unik dan berharga. Ceritamu adalah petualangan yang
+                indah, dan masa depanmu adalah kanvas kosong yang siap untuk dilukis dengan warna-warna kesuksesan
+                dan kebahagiaan. Jangan pernah menyerah, tetaplah kuat, dan teruslah menjadi inspirasi bagi
+                orang-orang di sekelilingmu.</p>
+            <p>Dengan penuh doa, harapan, dan doa-doa terbaik untuk perjalananmu ke depan, aku mengucapkan selamat
+                ulang tahun yang ke-22, Liliseo <b>Istri Jaehyun ke-999999999</b>. Semoga semua doa baik menyertaimu
+                hari ini dan selamanya. 💖</p>
+            <p>Dengan tulus dan penuh cinta,<br>Orang-orang yang menyayangimu</p>
+
         </div>
     </section>
 
@@ -900,6 +968,20 @@
         let journeyStarted = false;
         let scrollProgress = 0;
         let parallaxOffset = 0;
+
+        // Prevent scroll before journey starts
+        function preventScroll(e) {
+            e.preventDefault();
+        }
+
+        // Lock scroll by default
+        document.addEventListener('wheel', preventScroll, {passive: false});
+        document.addEventListener('touchmove', preventScroll, {passive: false});
+        window.addEventListener('keydown', (e) => {
+            if (['ArrowUp', 'ArrowDown', 'Space', 'PageUp', 'PageDown'].includes(e.key)) {
+                e.preventDefault();
+            }
+        });
 
         // Canvas Setup
         const canvas = document.getElementById('galaxyCanvas');
@@ -971,7 +1053,7 @@
                 const item = document.createElement('div');
                 item.className = 'photo-item photo-item-blur';
                 item.style.setProperty('--index', index);
-                
+
                 // Random size untuk variasi visual
                 const randomSize = 0.75 + Math.random() * 0.55; // 0.75 - 1.3
                 item.style.transform = `scale(${randomSize})`;
@@ -1025,8 +1107,13 @@
 
         // Start Journey
         function startJourney() {
-            document.body.classList.add('scrollable');
             journeyStarted = true;
+            
+            // Enable scrolling
+            document.removeEventListener('wheel', preventScroll);
+            document.removeEventListener('touchmove', preventScroll);
+            document.body.classList.add('scrollable');
+
             const landing = document.getElementById('landing');
             landing.style.opacity = '0';
             landing.style.pointerEvents = 'none';
