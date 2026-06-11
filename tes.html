@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selamat Ulang Tahun Liliseo ke-22</title>
+    
+    <!-- Google Fonts untuk Font Elegan -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==================== RESET DAN STYLING GLOBAL ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fce4ec 0%, #f8bbd0 25%, #f5a9b8 50%, #f8bbd0 75%, #fce4ec 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            color: #5d4e6d;
+            overflow-x: hidden;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Animasi Gradient Background */
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ==================== ANIMASI UMUM ==================== */
+        /* Fade-in Saat Halaman Dibuka */
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Floating Hearts Animasi */
+        @keyframes floatHeart {
+            0% {
+                opacity: 1;
+                transform: translateY(0) translateX(0) scale(1);
+            }
+            50% {
+                opacity: 1;
+                transform: translateY(-20px) translateX(10px) scale(1.1);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-100px) translateX(-10px) scale(0.5);
+            }
+        }
+
+        /* Sparkle/Twinkle Animasi */
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 0.3;
+                transform: scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* Confetti Fall Animasi */
+        @keyframes confettiFall {
+            0% {
+                opacity: 1;
+                transform: translateY(0) rotateZ(0deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(100vh) rotateZ(360deg);
+            }
+        }
+
+        /* Pulse Animasi */
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        /* ==================== CONTAINER DAN LAYOUT ==================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero-content {
+            z-index: 2;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4rem);
+            color: #d81b60;
+            margin-bottom: 20px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(216, 27, 96, 0.2);
+        }
+
+        .hero p {
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            color: #ad1457;
+            margin-bottom: 30px;
+            font-weight: 300;
+            line-height: 1.8;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Floating Balloons */
+        .balloon {
+            position: absolute;
+            border-radius: 50%;
+            opacity: 0.7;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        .balloon-1 {
+            width: 60px;
+            height: 80px;
+            background: #ff69b4;
+            left: 10%;
+            top: 20%;
+            animation-delay: 0s;
+        }
+
+        .balloon-2 {
+            width: 50px;
+            height: 70px;
+            background: #ffb6d9;
+            right: 15%;
+            top: 30%;
+            animation-delay: 1s;
+        }
+
+        .balloon-3 {
+            width: 55px;
+            height: 75px;
+            background: #ff1493;
+            left: 20%;
+            bottom: 20%;
+            animation-delay: 2s;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-30px) rotate(10deg);
+            }
+        }
+
+        /* ==================== GALERI FOTO ==================== */
+        .gallery-section {
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 20px;
+            padding: 60px 40px;
+            margin: 60px auto;
+            max-width: 1100px;
+            animation: fadeInUp 1.4s ease-out;
+        }
+
+        .gallery-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: #d81b60;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            animation: fadeInUp 1.6s ease-out;
+        }
+
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(216, 27, 96, 0.2);
+            aspect-ratio: 1;
+            cursor: pointer;
+            transform: translateY(0);
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(216, 27, 96, 0.35);
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        .gallery-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(216, 27, 96, 0.3), rgba(255, 20, 147, 0.3));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+        }
+
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* ==================== KARTU UCAPAN ==================== */
+        .message-section {
+            animation: fadeInUp 1.8s ease-out;
+        }
+
+        .message-card {
+            background: white;
+            border-radius: 20px;
+            padding: 50px 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 15px 50px rgba(216, 27, 96, 0.2);
+            border-left: 8px solid #ff69b4;
+            animation: fadeInUp 2s ease-out;
+        }
+
+        .message-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            color: #d81b60;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .message-card p {
+            font-size: 1.05rem;
+            color: #5d4e6d;
+            line-height: 2;
+            text-align: justify;
+            font-weight: 300;
+        }
+
+        /* ==================== DAFTAR DOA ==================== */
+        .wishes-section {
+            animation: fadeInUp 2.2s ease-out;
+        }
+
+        .wishes-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3rem);
+            color: #d81b60;
+            text-align: center;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        .wishes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .wish-card {
+            background: linear-gradient(135deg, #ffe0f0 0%, #ffb6d9 100%);
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(216, 27, 96, 0.15);
+            transition: all 0.3s ease;
+            animation: fadeInUp 2.4s ease-out;
+        }
+
+        .wish-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(216, 27, 96, 0.25);
+        }
+
+        .wish-card p {
+            font-size: 1.1rem;
+            color: #c2185b;
+            font-weight: 500;
+            line-height: 1.8;
+        }
+
+        /* ==================== MOTIVASI SECTION ==================== */
+        .motivation-section {
+            text-align: center;
+            padding: 80px 40px;
+            background: linear-gradient(135deg, rgba(255, 105, 180, 0.1), rgba(255, 182, 217, 0.1));
+            border-radius: 20px;
+            margin: 60px auto;
+            max-width: 1000px;
+            animation: fadeInUp 2.6s ease-out;
+        }
+
+        .motivation-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 8vw, 3.5rem);
+            color: #d81b60;
+            margin-bottom: 40px;
+            font-weight: 800;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        .motivation-text {
+            font-size: 1.2rem;
+            color: #ad1457;
+            line-height: 2;
+            font-weight: 300;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* ==================== PENUTUP SECTION ==================== */
+        .closing-section {
+            text-align: center;
+            padding: 80px 40px;
+            animation: fadeInUp 2.8s ease-out;
+        }
+
+        .closing-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 5vw, 2.8rem);
+            color: #d81b60;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .closing-text {
+            font-size: 1.1rem;
+            color: #ad1457;
+            font-weight: 300;
+            margin-bottom: 40px;
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .gallery-section {
+                padding: 40px 20px;
+                margin: 40px 20px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 15px;
+            }
+
+            .message-card {
+                padding: 30px 20px;
+                margin: 20px;
+            }
+
+            .message-card p {
+                font-size: 0.95rem;
+                line-height: 1.8;
+            }
+
+            .wishes-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+                padding: 0 20px;
+            }
+
+            .motivation-section {
+                padding: 50px 20px;
+                margin: 40px 20px;
+            }
+
+            .motivation-section h2 {
+                font-size: 2rem;
+            }
+
+            .motivation-text {
+                font-size: 1rem;
+            }
+
+            .closing-section {
+                padding: 50px 20px;
+            }
+
+            .balloon {
+                display: none;
+            }
+
+            section {
+                padding: 40px 0;
+            }
+        }
+
+        /* ==================== EFEK SPARKLE/PARTIKEL ==================== */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            animation: sparkle 1s ease-out forwards;
+        }
+
+        /* ==================== SCROLL TO TOP SMOOTH ==================== */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: rgba(216, 27, 96, 0.1);
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #ff69b4;
+            border-radius: 5px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #d81b60;
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero">
+        <!-- Balon dekoratif -->
+        <div class="balloon balloon-1"></div>
+        <div class="balloon balloon-2"></div>
+        <div class="balloon balloon-3"></div>
+
+        <div class="hero-content">
+            <h1>🎉 Selamat Ulang Tahun ke-22 Liliseo 🎂</h1>
+            <p>Semoga setiap langkahmu dipenuhi kebahagiaan, kesehatan, dan kesuksesan.</p>
+        </div>
+    </section>
+
+    <!-- ==================== GALERI FOTO ==================== -->
+    <div class="container">
+        <section class="gallery-section">
+            <h2>📸 Galeri Kenangan</h2>
+            <div class="gallery-grid">
+                <!-- Foto 1 -->
+                <div class="gallery-item">
+                    <img src="images/foto1.jpg" alt="Foto Kenangan 1">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 2 -->
+                <div class="gallery-item">
+                    <img src="images/foto2.jpg" alt="Foto Kenangan 2">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 3 -->
+                <div class="gallery-item">
+                    <img src="images/foto3.jpg" alt="Foto Kenangan 3">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 4 -->
+                <div class="gallery-item">
+                    <img src="images/foto4.jpg" alt="Foto Kenangan 4">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 5 -->
+                <div class="gallery-item">
+                    <img src="images/foto5.jpg" alt="Foto Kenangan 5">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 6 -->
+                <div class="gallery-item">
+                    <img src="images/foto6.jpg" alt="Foto Kenangan 6">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 7 -->
+                <div class="gallery-item">
+                    <img src="images/foto7.jpg" alt="Foto Kenangan 7">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 8 -->
+                <div class="gallery-item">
+                    <img src="images/foto8.jpg" alt="Foto Kenangan 8">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 9 -->
+                <div class="gallery-item">
+                    <img src="images/foto9.jpg" alt="Foto Kenangan 9">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 10 -->
+                <div class="gallery-item">
+                    <img src="images/foto10.jpg" alt="Foto Kenangan 10">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 11 -->
+                <div class="gallery-item">
+                    <img src="images/foto11.jpg" alt="Foto Kenangan 11">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+                <!-- Foto 12 -->
+                <div class="gallery-item">
+                    <img src="images/foto12.jpg" alt="Foto Kenangan 12">
+                    <div class="gallery-overlay">💝</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== KARTU UCAPAN UTAMA ==================== -->
+        <section class="message-section">
+            <div class="message-card">
+                <h2>💌 Ucapan Ulang Tahun</h2>
+                <p>
+                    Selamat ulang tahun yang ke-22, Liliseo.
+                    <br><br>
+                    Semoga di usia yang baru ini, segala impian dan harapanmu semakin dekat untuk diwujudkan. Semoga selalu diberikan kesehatan, kebahagiaan, rezeki yang berlimpah, serta orang-orang baik yang selalu mendukung setiap langkahmu.
+                    <br><br>
+                    Terima kasih karena telah menjadi pribadi yang kuat, baik, dan menginspirasi. Jangan pernah menyerah pada keadaan dan tetaplah melangkah meskipun jalan yang ditempuh tidak selalu mudah.
+                    <br><br>
+                    Tetap semangat mengejar cita-cita, tetap tersenyum menghadapi setiap tantangan, dan tetap menjadi versi terbaik dari dirimu sendiri.
+                    <br><br>
+                    Semoga tahun ini menjadi tahun yang penuh keberkahan, kebahagiaan, cinta, dan berbagai pencapaian indah yang layak kamu dapatkan.
+                    <br><br>
+                    Selamat ulang tahun, Liliseo. Semoga semua doa baik menyertaimu hari ini dan seterusnya. 💖
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== DAFTAR DOA DAN HARAPAN ==================== -->
+        <section class="wishes-section">
+            <h2>🙏 Doa dan Harapan Untukmu</h2>
+            <div class="wishes-grid">
+                <!-- Doa 1 -->
+                <div class="wish-card">
+                    <p>✨ Semoga selalu sehat jasmani dan rohani</p>
+                </div>
+                <!-- Doa 2 -->
+                <div class="wish-card">
+                    <p>✨ Semoga panjang umur dan panjang amal</p>
+                </div>
+                <!-- Doa 3 -->
+                <div class="wish-card">
+                    <p>✨ Semoga dimudahkan rezekinya setiap hari</p>
+                </div>
+                <!-- Doa 4 -->
+                <div class="wish-card">
+                    <p>✨ Semoga sukses dalam pendidikan dan karier</p>
+                </div>
+                <!-- Doa 5 -->
+                <div class="wish-card">
+                    <p>✨ Semoga selalu dikelilingi orang-orang baik</p>
+                </div>
+                <!-- Doa 6 -->
+                <div class="wish-card">
+                    <p>✨ Semoga semua impianmu segera terwujud</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MOTIVASI ==================== -->
+        <section class="motivation-section">
+            <h2>Tetap Semangat, Liliseo! 💪</h2>
+            <div class="motivation-text">
+                <p>
+                    Hidup adalah perjalanan yang indah penuh dengan tantangan dan peluang. 
+                    <br><br>
+                    Setiap hari adalah kesempatan baru untuk tumbuh, belajar, dan menjadi versi terbaik dari dirimu. 
+                    Jangan takut untuk bermimpi besar dan bekerja keras untuk mewujudkannya.
+                    <br><br>
+                    Kebahagiaan datang bukan hanya dari pencapaian, tetapi dari perjalanan menuju tujuanmu. 
+                    Nikmati setiap momen, rayakan setiap kemenangan kecil, dan belajar dari setiap jatuh.
+                    <br><br>
+                    Ingatlah bahwa kamu lebih kuat daripada yang kamu kira. Hadapi setiap hari dengan senyuman, 
+                    percaya pada dirimu, dan ketahui bahwa orang-orang di sekitarmu mendukungmu sepenuh hati.
+                    <br><br>
+                    <strong>Semoga tahun ini membawamu lebih dekat ke impianmu! 🌟</strong>
+                </p>
+            </div>
+        </section>
+
+        <!-- ==================== PENUTUP ==================== -->
+        <section class="closing-section">
+            <h2>💕 Dengan Penuh Doa dan Harapan Terbaik</h2>
+            <p class="closing-text">
+                Untuk Liliseo di usia ke-22 tahun ini. Terima kasih telah menjadi bagian dari cerita kami. 
+                <br>Semoga setiap langkah membawamu menuju kehidupan yang penuh makna dan kebahagiaan. 💖
+            </p>
+        </section>
+    </div>
+
+    <!-- ==================== JAVASCRIPT ANIMASI DAN EFEK ==================== -->
+    <script>
+        // ==================== FUNGSI MEMBUAT PARTIKEL HATI FLOATING ==================== 
+        function createFloatingHeart() {
+            const heart = document.createElement('div');
+            heart.innerHTML = '❤️';
+            heart.style.position = 'fixed';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.top = '100%';
+            heart.style.fontSize = Math.random() * 20 + 20 + 'px';
+            heart.style.opacity = '1';
+            heart.style.pointerEvents = 'none';
+            heart.style.animation = `floatHeart ${3 + Math.random() * 2}s ease-out forwards`;
+            heart.style.zIndex = '-1';
+            document.body.appendChild(heart);
+
+            // Hapus element setelah animasi selesai
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        // ==================== FUNGSI MEMBUAT SPARKLE ==================== 
+        function createSparkle(x, y) {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.innerHTML = '✨';
+            sparkle.style.left = x + 'px';
+            sparkle.style.top = y + 'px';
+            sparkle.style.fontSize = Math.random() * 15 + 15 + 'px';
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => {
+                sparkle.remove();
+            }, 1000);
+        }
+
+        // ==================== FUNGSI MEMBUAT CONFETTI ==================== 
+        function createConfetti() {
+            const confetti = document.createElement('div');
+            confetti.innerHTML = ['🎉', '🎊', '🎈', '💖', '⭐'][Math.floor(Math.random() * 5)];
+            confetti.style.position = 'fixed';
+            confetti.style.left = Math.random() * 100 + '%';
+            confetti.style.top = '-50px';
+            confetti.style.fontSize = Math.random() * 20 + 20 + 'px';
+            confetti.style.pointerEvents = 'none';
+            confetti.style.animation = `confettiFall ${3 + Math.random() * 2}s linear forwards`;
+            confetti.style.zIndex = '1';
+            document.body.appendChild(confetti);
+
+            setTimeout(() => {
+                confetti.remove();
+            }, 5000);
+        }
+
+        // ==================== ANIMASI SAAT HALAMAN DIBUKA ==================== 
+        window.addEventListener('load', () => {
+            // Buat floating hearts setiap 500ms
+            const heartInterval = setInterval(createFloatingHeart, 500);
+
+            // Buat confetti untuk 3 detik pertama
+            const confettiInterval = setInterval(createConfetti, 100);
+            setTimeout(() => {
+                clearInterval(confettiInterval);
+            }, 3000);
+
+            // Hentikan floating hearts setelah 10 detik
+            setTimeout(() => {
+                clearInterval(heartInterval);
+            }, 10000);
+        });
+
+        // ==================== EFEK SPARKLE SAAT KLIK ==================== 
+        document.addEventListener('click', (e) => {
+            createSparkle(e.clientX, e.clientY);
+            createFloatingHeart();
+        });
+
+        // ==================== EFEK SCROLL TAMBAHAN ==================== 
+        let lastScrollY = 0;
+        window.addEventListener('scroll', () => {
+            lastScrollY = window.scrollY;
+
+            // Ciptakan sparkle saat scroll setiap 2 detik
+            if (lastScrollY % 200 === 0) {
+                createSparkle(Math.random() * window.innerWidth, Math.random() * window.innerHeight);
+            }
+        });
+
+        // ==================== SMOOTH SCROLL EFFECT ==================== 
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // ==================== ANIMASI ELEMEN SAAT MASUK VIEWPORT ==================== 
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observer semua elemen dengan class tertentu
+        document.querySelectorAll('.gallery-item, .wish-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.5s ease';
+            observer.observe(el);
+        });
+
+        // ==================== EASTER EGG: BUAT HATI SAAT DOUBLE CLICK ==================== 
+        document.addEventListener('dblclick', () => {
+            for (let i = 0; i < 5; i++) {
+                setTimeout(() => {
+                    createFloatingHeart();
+                }, i * 100);
+            }
+        });
+
+        // ==================== ANIMASI HOVER PADA GIFT ITEMS ==================== 
+        document.querySelectorAll('.wish-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                createSparkle(card.offsetLeft + card.offsetWidth / 2, card.offsetTop);
+            });
+        });
+
+        console.log('🎉 Halaman Ulang Tahun Liliseo Berhasil Dimuat! 🎂');
+    </script>
+</body>
+</html>
